@@ -13,8 +13,8 @@ El sistema incorporará un módulo de gestión de alertas tempranas para el fluj
 
 ## Requisito de calidad asociado
 
-Para garantizar un rendimiento y desempeño eficientes en el procesamiento de eventos, las alertas del flujo de caja deberan ser evaluadas, procesadas y entregadas a los usuarios finales en un tiempo estimado de 5 minutos ($\le 5\text{ min}$) posterior a la actualización de las fuentes de datos contables o a la ejecución de una nueva simulación financiera.
+Para garantizar un rendimiento y desempeño eficientes en el procesamiento de eventos, las alertas de flujo de caja deberán entregarse a los destinatarios en un tiempo máximo de 5 minutos en el 95 % de los casos, contados desde la actualización de las fuentes de datos contables o desde la ejecución de una nueva simulación financiera hasta que la alerta aparece en el sistema. Además, al menos el 99 % de las alertas generadas deberá entregarse correctamente.
 
 ## Justificación de la decisión
 
-En el enunciado del proyecto se especifica que la PYME de comercio electrónico enfrenta problemas significativos con flujos de caja irregulares y dificultades en la planificación a largo plazo. Aunque el sistema original contempla la visualización de KPIs y la simulación de escenarios, no incluye un mecanismo proactivo de notificación. Esta extensión fue seleccionada por el equipo para transformar los datos del dashboard en acciones preventivas, permitiendo a la administración anticiparse a crisis de liquidez.
+El enunciado identifica flujos de caja irregulares y dificultades de planificación como problemas centrales de la PYME de comercio electrónico. Este tipo de empresa enfrenta variaciones bruscas de ingresos y gastos (campañas, temporadas altas, pagos a proveedores). Aunque el sistema original permite visualizar KPIs y simular escenarios, no ofrece un mecanismo proactivo de aviso. Esta extensión transforma los datos del dashboard en acciones preventivas y apoya la meta de decisiones financieras oportunas. El equipo es consciente de que introduce riesgos propios, como falsas alarmas, fatiga de alertas y dependencia de un servicio de correo, que se tratarán en el registro de riesgos.
