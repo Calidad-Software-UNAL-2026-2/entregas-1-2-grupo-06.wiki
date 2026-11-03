@@ -1,9 +1,5 @@
 # Paso 1 — Extensión del Modelo Verbal
 
-> Recuerda: mínimo 1 funcionalidad adicional + 1 requisito de calidad
-> asociado, señalados explícitamente como decisión del equipo (no parte
-> del enunciado original).
-
 > **Aclaración explícita:** La funcionalidad, el requisito de calidad y la justificación presentados a continuación corresponden a una extensión diseñada e incorporada por decisión del equipo de desarrollo, y no formaban parte del enunciado original del proyecto FinAnalyze.
 
 
