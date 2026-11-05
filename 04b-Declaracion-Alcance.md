@@ -21,9 +21,9 @@
 | Gestión | Modelo de ciclo de vida iterativo incremental (definido en [04c](04c-Modelo-Ciclo-Vida)), con entregas por incremento dentro de los seis meses del proyecto. Equipo fijo de cuatro integrantes. La planeación y la documentación siguen ISO/IEC/IEEE 12207:2017, CMMI y la estructura del PMP de ISO/IEC/IEEE 16326:2009, y se gestionan en GitHub (wiki, issues y Project). |
 | Calidad | Los umbrales del enunciado son compromisos del proyecto: tiempo de respuesta máximo de 2 s (§5, §6), hasta 1000 usuarios simultáneos y 99,9 % de disponibilidad (§5), SUS ≥ 80, funcionamiento sin fallos en al menos el 98 % de las sesiones y cambios implementados en menos de 24 h (§6), autenticación de dos factores, encriptación de datos sensibles y nivel 3 de seguridad (§6), y pautas de diseño inclusivo (§5). |
 | Integración | El sistema se integra con los sistemas existentes de la empresa (ERP y contabilidad) y no los reemplaza (§3). Las interfaces concretas se detallan en [02e](02e-Requisitos-Interfaz). |
-| Legal | Los datos personales y financieros se tratan conforme a la ley de protección de datos aplicable. Supuesto: Ley 1581 de 2012 (Colombia), por confirmar con el docente. |
-| Dependencia del cliente | La empresa debe dar acceso a su ERP y sistema contable, y aportar su historial financiero: sin historial suficiente no se pueden generar proyecciones (§3). También debe aportar la línea base de su método actual para poder medir las metas de reducir en un 50 % el tiempo de análisis y mejorar en un 30 % la precisión (§3). Un retraso en estos accesos afecta las pruebas de integración y de proyecciones (decisión del equipo). |
-| Dependencia de terceros | Las alertas de flujo de caja por correo electrónico dependen de un servicio externo de correo (decisión del equipo, extensión EXT-2). |
+| Legal | Los datos personales y financieros se tratan conforme a la ley de protección de datos aplicable. Ley 1581 de 2012 (Colombia) |
+| Dependencia del cliente | La empresa debe dar acceso a su ERP y sistema contable, y aportar su historial financiero: sin historial suficiente no se pueden generar proyecciones (§3). También debe aportar la línea base de su método actual para poder medir las metas de reducir en un 50 % el tiempo de análisis y mejorar en un 30 % la precisión (§3). Un retraso en estos accesos afecta las pruebas de integración y de proyecciones. |
+| Dependencia de terceros | Las alertas de flujo de caja por correo electrónico dependen de un servicio externo de correo (extensión EXT-2). |
 
 ## 3. Qué entra en el alcance
 
