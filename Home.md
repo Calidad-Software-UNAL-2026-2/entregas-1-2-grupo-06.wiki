@@ -26,7 +26,7 @@ Registren aquí el reparto antes de empezar.
 | 2 | Actores, necesidades, requisitos de interfaz | [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] | ✅ |
 | 2 | Módulos y requisitos funcionales/no funcionales | Pestaña Issues + vista "Registro de Requisitos" del Project | ✅ |
 | 3 | Caracterización del mapa de procesos | [[03a-Mapa-Procesos-Caracterizacion]] | ⬜ |
-| 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ⬜ |
+| 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ✅ |
 | 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | ⬜ |
 | 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ⬜ |
 | 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ⬜ |
