@@ -4,8 +4,14 @@
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
-
+| **OG. General** |  Desarrollar una herramienta de software, FinAnalyze, que optimice el análisis financiero de una PYME de comercio electrónico, promoviendo la toma de decisiones estratégicas informadas. _(Modelo verbal, §3)_           |
+| **OE-1. Integración de datos** | Integrar múltiples fuentes de datos financieros, entre ellas el ERP y el sistema contable de la empresa, para analizarlas de forma conjunta. _(Modelo verbal, §3; módulo MOD-02)_ |
+| **OE-2. Dashboard interactivo** | Desarrollar un dashboard interactivo que presente información clara y concisa, con KPIs en tiempo real, reportes automáticos y recomendaciones, con un tiempo de respuesta máximo de 2 segundos y una puntuación SUS mínima de 80. _(Modelo verbal, §3, §4 y §6; módulos MOD-03 y MOD-04)_ |
+| **OE-3. Análisis predictivo** | Implementar algoritmos de análisis predictivo que generen proyecciones basadas en datos históricos y permitan simular escenarios, mejorando en un 30 % la precisión de las proyecciones. _(Modelo verbal, §3 y §4; módulo MOD-05; RNF-15)_ |
+| **OE-4. Eficiencia del análisis** | Reducir en un 50 % el tiempo que la empresa dedica al análisis financiero. _(Modelo verbal, §3; RNF-16)_ |
+| **OE-5. Alertas tempranas de flujo de caja** | Anticipar problemas de liquidez mediante alertas preventivas cuando los saldos reales o las proyecciones caigan por debajo de los umbrales definidos por el director financiero, entregadas en un máximo de 5 minutos en el 95 % de los casos y correctamente en al menos el 99 %. **Decisión del equipo** (extensión del modelo verbal, EXT-1 a EXT-3; módulo MOD-06). |
+| **OE-6. Calidad del servicio** | Garantizar seguridad (autenticación de dos factores, encriptación de datos sensibles y nivel 3 de seguridad), disponibilidad del 99,9 %, funcionamiento sin fallos en al menos el 98 % de las sesiones, cambios implementados en menos de 24 horas y soporte de hasta 1000 usuarios simultáneos. _(Modelo verbal, §5 y §6; módulos MOD-00 y MOD-01)_ |
+| **OE-7. Gestión del proyecto** | Ejecutar el proyecto en seis meses, cubriendo las fases de investigación, desarrollo, pruebas y despliegue. _(Modelo verbal, §3)_ |
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
