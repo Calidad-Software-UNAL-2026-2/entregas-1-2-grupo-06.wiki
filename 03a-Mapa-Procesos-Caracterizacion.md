@@ -251,3 +251,4 @@ Recursos: Equipo de desarrollo, repositorio GitHub, entorno de despliegue, docum
 
 <img width="913" height="414" alt="image" src="https://github.com/user-attachments/assets/d0efd774-38fc-49d9-a0d3-ddaff7f83fc1" />
 
+Link: https://lucid.app/lucidchart/ad152b1a-a825-4d2c-b1b6-d7268b0bdc8e/edit?viewport_loc=-76%2C-610%2C2140%2C1122%2C0_0&invitationId=inv_7391cf69-4856-424d-a21d-98ce513a36bb
