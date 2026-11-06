@@ -27,11 +27,29 @@
 
 ## 3. Qué entra en el alcance
 
--
+- **Producto: 7 módulos, 40 requisitos funcionales y 23 no funcionales**, gestionados como issues en el repositorio:
+  - MOD-01 Administración y seguridad (RF-01 a RF-07): acceso con segundo factor, usuarios, roles y permisos, sesiones y parámetros de la empresa.
+  - MOD-02 Integración de datos (RF-08 a RF-15): conexión con el ERP, el sistema contable y otras fuentes (pasarela de pagos, plataforma de comercio electrónico), importación de archivos CSV o Excel, sincronización programada, normalización y conservación de datos históricos.
+  - MOD-03 Dashboard y KPIs (RF-16 a RF-23): KPIs en tiempo real, flujo de caja, gráficos interactivos, comparación de periodos, indicadores propios y personalización.
+  - MOD-04 Reportes y recomendaciones (RF-24 a RF-28): informes detallados, reportes automáticos, exportación a PDF y Excel, recomendaciones y notificaciones dentro de la plataforma.
+  - MOD-05 Análisis predictivo y simulación (RF-29 a RF-34): proyecciones a partir de datos históricos, simulación de escenarios, evaluación de la precisión y horizontes de proyección.
+  - MOD-06 Alertas tempranas de flujo de caja (RF-35 a RF-40): umbrales configurables, evaluación de saldos reales y proyecciones, y notificaciones dentro de la plataforma y por correo electrónico. **Decisión del equipo** (extensión del modelo verbal).
+  - MOD-00 Transversal: los 14 requisitos de calidad que aplican a todo el sistema, y los demás RNF asignados a cada módulo.
+- **Interfaces con sistemas externos** descritas en [02e](02e-Requisitos-Interfaz): ERP, sistema contable, plataforma de comercio electrónico y pasarela de pagos, y servicio de correo electrónico.
+- **Ciclo de desarrollo completo** dentro de los seis meses: requisitos, diseño, implementación y pruebas del backend y del frontend, integración y pruebas del sistema, y despliegue de una versión funcional en el entorno de destino (§3).
+- **Documentación técnica y de uso**: arquitectura, modelo de datos, API, instalación y utilización.
+- **Verificación del cumplimiento de los umbrales de calidad** definidos en los RNF.
 
 ## 4. Qué NO entra en el alcance
 
--
+- **Reemplazo o modificación del ERP, del sistema contable y de la plataforma de comercio electrónico.** FinAnalyze se integra con los sistemas existentes y no los sustituye (§3).
+- **Registro de transacciones o contabilidad.** El sistema analiza y proyecta datos que provienen de otras fuentes; no es un sistema contable.
+- **Corrección de datos en los sistemas de origen.** FinAnalyze marca los registros que no puede normalizar (RF-14), pero no los corrige en el ERP ni en la contabilidad.
+- **Ejecución automática de decisiones o movimientos de dinero.** El sistema recomienda y alerta; las decisiones las toman los usuarios.
+- **Aplicaciones móviles nativas.** El acceso es por navegador (RNF-19).
+- **Otras funcionalidades evaluadas como extensión y no seleccionadas**, como multimoneda e impuestos por país o la explicación detallada de las proyecciones. Solo se incorporó la extensión de alertas de flujo de caja.
+- **Adquisición de licencias o servicios de terceros** (ERP, sistema contable, servicio de correo electrónico): los aporta la empresa o el proveedor correspondiente.
+- **Soporte y operación posteriores a la entrega final**, más allá de los seis meses del proyecto.
 
 > Los criterios de aceptación y las exclusiones no se redactan como
 > secciones separadas: quedan cubiertos implícitamente por los
