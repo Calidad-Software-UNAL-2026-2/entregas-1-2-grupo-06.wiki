@@ -249,6 +249,5 @@ Recursos: Equipo de desarrollo, repositorio GitHub, entorno de despliegue, docum
 
 ## 4. Diagrama del mapa de procesos
 
-Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y su relación entre sí, y arrástrelo directamente a este editor — GitHub lo sube y genera el enlace automáticamente.
+<img width="913" height="414" alt="image" src="https://github.com/user-attachments/assets/d0efd774-38fc-49d9-a0d3-ddaff7f83fc1" />
 
-<!-- Arrastra aquí la imagen del mapa de procesos -->
