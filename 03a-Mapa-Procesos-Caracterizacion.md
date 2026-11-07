@@ -164,6 +164,6 @@ Use este bloque una vez por cada proceso seleccionado, sin importar su tipo:
 
 ## 4. Diagrama del mapa de procesos
 
-<img width="913" height="414" alt="image" src="https://github.com/user-attachments/assets/d0efd774-38fc-49d9-a0d3-ddaff7f83fc1" />
+<img width="1410" height="671" alt="Captura de pantalla 2026-11-07 163605" src="https://github.com/user-attachments/assets/3d9f9eac-5f1a-4557-8396-bbe3fc15ab09" />
 
 Link: https://lucid.app/lucidchart/ad152b1a-a825-4d2c-b1b6-d7268b0bdc8e/edit?viewport_loc=-76%2C-610%2C2140%2C1122%2C0_0&invitationId=inv_7391cf69-4856-424d-a21d-98ce513a36bb
