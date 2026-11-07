@@ -61,7 +61,7 @@ _Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
 Arrastra la imagen/captura directamente a este editor — GitHub la sube
 y genera el enlace automáticamente._
 
-<!-- Arrastra aquí la imagen del EDT -->
+<img width="1920" height="1080" alt="FinAnalyze" src="https://github.com/user-attachments/assets/dff7be7e-693d-471f-a5de-59d2cd6c3915" />
 
 ## 6. Índice de entregables del proyecto
 
