@@ -107,9 +107,9 @@ Como el modelo es incremental, las estimaciones no se congelan: al cerrar cada i
 | SP 3.2 Ajustar el plan de proyecto para reflejar recursos estimados vs. disponibles | *"Ajustar el plan de proyecto para reflejar recursos estimados vs. disponibles"* | Aplica | La estimación indica una dedicación mayor a la prevista; esta práctica obliga a conciliar esfuerzo y capacidad |
 | SP 3.1 y SP 3.3 | — | No se aplican | Revisión de otros planes y compromisos formales exceden esta entrega |
 
-**2.2 Objetivo genérico GG 2 Institucionalizar un proceso administrado (Axentia, p. 12)**
+**2.2 Objetivo genérico GG 2 Institucionalizar un proceso administrado**
 
-| Práctica genérica | Cita textual | Decisión | Cómo se cumple |
+| Práctica genérica | Cita textual (Axentia, p. 12) | Decisión | Cómo se cumple |
 | --- | --- | --- | --- |
 | GP 2.2 Planificar el proceso | *"Planificar el proceso"* | Aplica | Esta introducción define cómo se estima, se programa y se presupuesta, y en qué orden |
 | GP 2.3 Proveer Recursos | *"Proveer Recursos"* | Aplica | GitHub (wiki, issues y Project), hojas de cálculo y tiempo del equipo |
