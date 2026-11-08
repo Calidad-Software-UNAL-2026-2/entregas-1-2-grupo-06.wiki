@@ -50,7 +50,7 @@ Como el modelo es incremental, las estimaciones no se congelan: al cerrar cada i
 
 | Limitación | Cómo se atiende en el proyecto |
 | --- | --- |
-| Una nota de la p. 38 aclara que los procesos de gestión técnica de la norma no constituyen un sistema completo de gestión de proyectos | El equipo la complementa con las prácticas de CMMI y con técnicas de estimación y programación que la norma no prescribe: FPA, Planning Poker, PERT y ruta crítica |
+| Una nota de la p. 38 aclara que los procesos de gestión técnica de la norma no constituyen un sistema completo de gestión de proyectos | El equipo la complementa con las prácticas de CMMI y con técnicas de estimación y programación que la norma no prescribe: FPA, Planning Poker, PERT y ruta crítica (Ejercicios solicitados para el proyecto) |
 
 **1.2 Cláusulas seleccionadas de 6.3.1 Proceso de Planificación del Proyecto**
 
