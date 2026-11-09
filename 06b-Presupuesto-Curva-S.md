@@ -12,11 +12,10 @@
 _(tabla o gráfico acumulado de costo planeado vs. tiempo — puede
 adjuntarse como imagen exportada de la hoja de cálculo)_
 
-<!-- Arrastra aquí 
 <img width="1776" height="860" alt="FinAnalyze" src="https://github.com/user-attachments/assets/05bec513-f56c-4874-868e-577b19bee104" />
-la imagen/gráfico de la curva S -->
 
 ---
+
 [FinAnalyze_Presupuesto_CurvaS.xlsx](https://github.com/user-attachments/files/34602895/FinAnalyze_Presupuesto_CurvaS.xlsx)
 
 
@@ -26,7 +25,7 @@ _Síntesis breve de lo desarrollado en el Project del equipo (cronograma,
 hitos, PERT, ruta crítica) para quien revise sin tener que interpretar
 todo directamente desde la herramienta._
 
-| Concepto | Valor | Justificación |
+| Elemento | Dónde | Resultado |
 |---|---|---|
 Hitos | Milestones del repositorio | 5 hitos con descripción y fecha de vencimiento: HIT-0 (fase de inicio, 04/12/2026) y HIT-1 a HIT-4 (versiones V1 a V4, la última el 19/04/2027) |
 Actividades | Issues [ACT-XX] con la etiqueta actividad | 43 actividades en la red de dependencias y una de esfuerzo continuo (ACT-44), cada una con PERT, CPM y semanas de inicio y fin |
