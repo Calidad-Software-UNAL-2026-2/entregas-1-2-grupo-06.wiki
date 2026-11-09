@@ -152,7 +152,7 @@ resultados finales de ambas técnicas._
 | Estimación consolidada | Optimista 2.540 h; más probable 3.313,75 h; pesimista 4.087,5 h; esperado (PERT) 3.313,75 h (20,7 meses-persona) | El más probable es el promedio de las dos técnicas. Planning Poker queda un 37,9 % por debajo de FPA, por encima del umbral del 30 % que fija la hoja, así que se adopta el rango entre ambas y no una sola técnica
 -- | -- | --
 
-[FinAnalyze_Estimacion_FPA_PlanningPoker.xlsx](https://github.com/user-attachments/files/34602470/FinAnalyze_Estimacion_FPA_PlanningPoker.xlsx)
+[FinAnalyze_Estimacion_FPA_PlanningPoker.xlsx](https://github.com/user-attachments/files/34602541/FinAnalyze_Estimacion_FPA_PlanningPoker.xlsx)
 
 ---
 
