@@ -4,17 +4,21 @@
 
 | Concepto | Valor | Justificación |
 |---|---|---|
-| Reserva de contingencia | | |
-| Reserva de gestión | | |
+| Reserva de contingencia | $14.911.875 | 10 % del costo base de $ 149.118.750 (decisión del equipo). Cubre los riesgos identificados en el Registro de Riesgos (RSG-01 a RSG-05). Forma parte de la línea base de costo |
+| Reserva de gestión | $8.201.531 | 5 % de la línea base de costo de $ 164.030.625. Cubre riesgos no identificados. No forma parte de la línea base y solo se libera con autorización del docente o monitor, que en el escenario de la licitación cumple el rol de la alta gerencia |
 
 ## Curva S
 
 _(tabla o gráfico acumulado de costo planeado vs. tiempo — puede
 adjuntarse como imagen exportada de la hoja de cálculo)_
 
-<!-- Arrastra aquí la imagen/gráfico de la curva S -->
+<!-- Arrastra aquí 
+<img width="1776" height="860" alt="FinAnalyze" src="https://github.com/user-attachments/assets/05bec513-f56c-4874-868e-577b19bee104" />
+la imagen/gráfico de la curva S -->
 
 ---
+[FinAnalyze_Presupuesto_CurvaS.xlsx](https://github.com/user-attachments/files/34602895/FinAnalyze_Presupuesto_CurvaS.xlsx)
+
 
 ## Resumen y conclusión del trabajo práctico en GitHub Projects
 
@@ -22,4 +26,11 @@ _Síntesis breve de lo desarrollado en el Project del equipo (cronograma,
 hitos, PERT, ruta crítica) para quien revise sin tener que interpretar
 todo directamente desde la herramienta._
 
-- 
+| Concepto | Valor | Justificación |
+|---|---|---|
+Hitos | Milestones del repositorio | 5 hitos con descripción y fecha de vencimiento: HIT-0 (fase de inicio, 04/12/2026) y HIT-1 a HIT-4 (versiones V1 a V4, la última el 19/04/2027) |
+Actividades | Issues [ACT-XX] con la etiqueta actividad | 43 actividades en la red de dependencias y una de esfuerzo continuo (ACT-44), cada una con PERT, CPM y semanas de inicio y fin |
+Ruta crítica | Etiqueta ruta-critica | 36 de las 43 actividades. Tienen holgura solo la infraestructura (ACT-03) y las ramas paralelas de MOD-01 (ACT-06 a ACT-08) y MOD-04 (ACT-20 a ACT-22) |
+Gantt | Vista «Roadmap» del Project | Barras con los campos Start date y Target date, agrupadas por Milestone y con los hitos como marcadores
+Riesgos | Issues [RSG-XX] con la etiqueta riesgo | 5 riesgos (RSG-01 a RSG-05), cada uno con responsable, estrategia y plan de acción
+Presupuesto | Esta página | Línea base de costo de $ 164.030.625 y presupuesto total de $ 172.232.156, con reservas de contingencia y de gestión |
