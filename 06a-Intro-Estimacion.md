@@ -147,10 +147,12 @@ resultados finales de ambas técnicas._
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-| FPA | | |
-| Planning Poker | | |
+| FPA | 375 puntos de función sin ajustar; VAF 1,09; 408,75 puntos ajustados; 4.087,5 horas-persona (25,5 meses-persona) | 82 funciones: 15 ILF, 3 EIF, 29 EI, 21 EO y 14 EQ. Grado total de influencia de 44. Productividad supuesta de 10 horas por punto |
+| Planning Poker | 254 puntos de historia; 2.032 horas base; 2.540 horas-persona con la sobrecarga (15,9 meses-persona) |Los 40 requisitos quedaron con consenso del equipo tras dos rondas de votación. Se asume 1 punto = 8 horas y una sobrecarga del 25 % por gestión, arquitectura, infraestructura, despliegue y calidad, que no están en las historias |
+| Estimación consolidada | Optimista 2.540 h; más probable 3.313,75 h; pesimista 4.087,5 h; esperado (PERT) 3.313,75 h (20,7 meses-persona) | El más probable es el promedio de las dos técnicas. Planning Poker queda un 37,9 % por debajo de FPA, por encima del umbral del 30 % que fija la hoja, así que se adopta el rango entre ambas y no una sola técnica
+-- | -- | --
 
-<!-- Arrastra aquí el archivo de Excel con el detalle completo -->
+[FinAnalyze_Estimacion_FPA_PlanningPoker.xlsx](https://github.com/user-attachments/files/34602470/FinAnalyze_Estimacion_FPA_PlanningPoker.xlsx)
 
 ---
 
