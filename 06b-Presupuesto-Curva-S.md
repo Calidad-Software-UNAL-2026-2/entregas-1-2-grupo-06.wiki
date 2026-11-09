@@ -25,6 +25,8 @@ _Síntesis breve de lo desarrollado en el Project del equipo (cronograma,
 hitos, PERT, ruta crítica) para quien revise sin tener que interpretar
 todo directamente desde la herramienta._
 
+**Resumen**
+
 | Elemento | Dónde | Resultado |
 |---|---|---|
 Hitos | Milestones del repositorio | 5 hitos con descripción y fecha de vencimiento: HIT-0 (fase de inicio, 04/12/2026) y HIT-1 a HIT-4 (versiones V1 a V4, la última el 19/04/2027) |
@@ -33,3 +35,11 @@ Ruta crítica | Etiqueta ruta-critica | 36 de las 43 actividades. Tienen holgura
 Gantt | Vista «Roadmap» del Project | Barras con los campos Start date y Target date, agrupadas por Milestone y con los hitos como marcadores
 Riesgos | Issues [RSG-XX] con la etiqueta riesgo | 5 riesgos (RSG-01 a RSG-05), cada uno con responsable, estrategia y plan de acción
 Presupuesto | Esta página | Línea base de costo de $ 164.030.625 y presupuesto total de $ 172.232.156, con reservas de contingencia y de gestión |
+
+**Conclusiones**
+
+| Tema | Conclusión |
+Viabilidad del plazo | El plan dura 22,2 semanas esperadas frente al límite de 26, con 3,8 semanas de reserva (unos 19 días hábiles, muy por encima de la desviación estándar de la ruta crítica, de 2,8 días). Cabe en los seis meses solo con una dedicación de al menos 34 horas semanales por integrante; con 30 horas la misma estimación llegaría a unas 29,6 semanas y superaría el plazo |
+Ruta crítica | La nivelación de recursos (máximo 4 personas) deja casi todo el trabajo en serie, por eso 36 de 43 actividades son críticas y cualquier atraso en ellas mueve la fecha de entrega |
+Estimación | Las dos técnicas difieren un 37,9 %, por encima del umbral del 30 %. Por eso la estimación consolidada usa el rango entre ambas, y se reestima al cerrar cada incremento |
+Seguimiento | Al cerrar cada incremento se compara el avance y el costo reales con la curva S y se reestiman los incrementos siguientes (ISO/IEC/IEEE 12207, 6.3.2) |
