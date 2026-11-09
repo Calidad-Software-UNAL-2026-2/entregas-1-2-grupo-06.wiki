@@ -39,6 +39,7 @@ Presupuesto | Esta página | Línea base de costo de $ 164.030.625 y presupuesto
 **Conclusiones**
 
 | Tema | Conclusión |
+|---|---|
 Viabilidad del plazo | El plan dura 22,2 semanas esperadas frente al límite de 26, con 3,8 semanas de reserva (unos 19 días hábiles, muy por encima de la desviación estándar de la ruta crítica, de 2,8 días). Cabe en los seis meses solo con una dedicación de al menos 34 horas semanales por integrante; con 30 horas la misma estimación llegaría a unas 29,6 semanas y superaría el plazo |
 Ruta crítica | La nivelación de recursos (máximo 4 personas) deja casi todo el trabajo en serie, por eso 36 de 43 actividades son críticas y cualquier atraso en ellas mueve la fecha de entrega |
 Estimación | Las dos técnicas difieren un 37,9 %, por encima del umbral del 30 %. Por eso la estimación consolidada usa el rango entre ambas, y se reestima al cerrar cada incremento |
