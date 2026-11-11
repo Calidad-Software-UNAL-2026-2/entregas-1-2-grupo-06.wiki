@@ -6,9 +6,18 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 ### 1.1 Procesos vs. requisitos de calidad (no funcionales)
 
-| Proceso del ciclo de vida | ¿Está involucrado en la gestión de requisitos de calidad? (Cuál/Cuáles Requisitos) | Cómo se involucra |
-|---|---|---|
-| | | |
+|Proceso del ciclo de vida | ¿Está involucrado en la gestión de requisitos de calidad? (Cuál/Cuáles requisitos) | Cómo se involucra
+-- | -- | --
+Análisis y definición de requisitos | RNF-01 al RNF-23 | Identifica, documenta y establece los criterios de aceptación de los requisitos no funcionales, asegurando que las características de calidad sean medibles y trazables.
+Diseño de arquitectura y componentes | RNF-01, RNF-02, RNF-03, RNF-07, RNF-08, RNF-09, RNF-10, RNF-11, RNF-12, RNF-13, RNF-17, RNF-18, RNF-19, RNF-21, RNF-22, RNF-23 | Define las decisiones arquitectónicas necesarias para cumplir el rendimiento, la disponibilidad, la escalabilidad, la seguridad, la interoperabilidad y la mantenibilidad del sistema.
+Gestión de infraestructura y herramientas | RNF-02, RNF-03, RNF-07, RNF-09, RNF-10, RNF-12, RNF-21, RNF-23 | Proporciona y configura los recursos tecnológicos necesarios para soportar la concurrencia, disponibilidad, seguridad y recuperación de los servicios.
+Implementación del backend | RNF-01, RNF-02, RNF-03, RNF-07, RNF-08, RNF-09, RNF-10, RNF-11, RNF-12, RNF-13, RNF-14, RNF-15, RNF-16, RNF-17, RNF-18, RNF-20, RNF-21, RNF-22, RNF-23 | Implementa la lógica de negocio, los cálculos financieros, las integraciones, los controles de seguridad y el procesamiento de alertas, atendiendo los criterios de rendimiento y fiabilidad.
+Pruebas del backend | RNF-01, RNF-02, RNF-03, RNF-07, RNF-08, RNF-09, RNF-10, RNF-11, RNF-12, RNF-14, RNF-15, RNF-16, RNF-17, RNF-20, RNF-21, RNF-22, RNF-23 | Verifica mediante pruebas funcionales, de rendimiento, seguridad y exactitud que los servicios y cálculos del backend cumplan los umbrales establecidos.
+Implementación del frontend | RNF-01, RNF-04, RNF-05, RNF-06, RNF-08, RNF-09, RNF-11, RNF-18, RNF-19 | Desarrolla las interfaces y mecanismos de interacción, considerando tiempos de respuesta, usabilidad, accesibilidad, compatibilidad con navegadores y controles de acceso.
+Integración y pruebas del sistema | RNF-01 al RNF-23 | Comprueba el cumplimiento de los requisitos no funcionales en el sistema integrado, incluyendo rendimiento, disponibilidad, seguridad, interoperabilidad, accesibilidad y entrega de alertas.
+Aseguramiento de la calidad | RNF-01 al RNF-23 | Revisa que los procesos y entregables cumplan los criterios de calidad definidos, verifica evidencias de cumplimiento y registra las desviaciones para su corrección.
+Despliegue y transición | RNF-03, RNF-08, RNF-09, RNF-10, RNF-11, RNF-12, RNF-17, RNF-18, RNF-21, RNF-23 | Prepara y configura el entorno de producción, verifica las condiciones de operación y seguridad, y facilita la transición del sistema a su entorno de uso|
+
 
 ### 1.2 Procesos vs. riesgos
 
