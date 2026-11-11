@@ -21,9 +21,20 @@ Despliegue y transición | RNF-03, RNF-08, RNF-09, RNF-10, RNF-11, RNF-12, RNF-1
 
 ### 1.2 Procesos vs. riesgos
 
-| Proceso del ciclo de vida | ¿Está involucrado en la gestión de riesgos? (Cuál/Cuáles Riesgos) | Cómo se involucra |
-|---|---|---|
-| | | |
+|Proceso del ciclo de vida | ¿Está involucrado en la gestión de riesgos? (Cuál/Cuáles Riesgos) | Cómo se involucra
+-- | -- | --
+Gestión de riesgos | RSG-01, RSG-02, RSG-03, RSG-04, RSG-05 | Identifica, analiza, prioriza y realiza seguimiento a los riesgos del proyecto. Coordina la aplicación de las estrategias de respuesta y verifica la efectividad de los planes de mitigación, transferencia y prevención.
+Gestión y dirección del proyecto | RSG-02, RSG-03, RSG-05 | Supervisa los riesgos que pueden afectar los objetivos del proyecto, facilita la toma de decisiones y asigna los recursos necesarios para responder a desviaciones importantes.
+Planificación, seguimiento y gestión de la configuración | RSG-02, RSG-05 | Realiza seguimiento al cronograma y al esfuerzo estimado, identifica desviaciones y permite ajustar la planificación ante dificultades en el desarrollo del algoritmo predictivo o de la vista web.
+Diseño de arquitectura y componentes | RSG-01, RSG-02, RSG-03, RSG-04 | Define soluciones arquitectónicas para reducir la latencia de sincronización, mejorar la confiabilidad del algoritmo, soportar la continuidad del servicio y validar la estructura de los datos recibidos.
+Gestión de infraestructura y herramientas | RSG-01, RSG-03 | Configura los recursos tecnológicos, mecanismos de monitoreo y servicios necesarios para reducir los problemas de rendimiento y detectar interrupciones en la infraestructura cloud.
+Análisis y definición de requisitos | RSG-02, RSG-04 | Define las condiciones esperadas para los cálculos predictivos y establece los formatos, estructuras y reglas de validación de los datos que deben recibirse desde los sistemas contables.
+Implementación del backend | RSG-01, RSG-02, RSG-04 | Implementa mecanismos de procesamiento asíncrono y almacenamiento en caché, desarrolla la lógica predictiva y establece validaciones de los datos para evitar errores en los cálculos financieros.
+Pruebas del backend | RSG-01, RSG-02, RSG-04 | Verifica el rendimiento de las consultas y servicios, evalúa la precisión de los resultados predictivos y comprueba el comportamiento del sistema ante datos incompletos o inconsistentes.
+Implementación del frontend | RSG-05 | Aplica prototipado temprano y utiliza componentes gráficos adecuados para reducir la incertidumbre sobre el esfuerzo requerido para desarrollar los tableros financieros y el módulo de alertas tempranas.
+Integración y pruebas del sistema | RSG-01, RSG-02, RSG-03, RSG-04 | Comprueba el comportamiento conjunto de las integraciones contables, los cálculos predictivos y los servicios del sistema, identificando fallos de rendimiento, disponibilidad o procesamiento de datos.
+Despliegue y transición | RSG-03 | Configura y verifica el entorno de producción, los mecanismos de monitoreo y las condiciones de disponibilidad del proveedor cloud para reducir el impacto de posibles interrupciones|
+
 
 ### 1.3 Procesos vs. ruta crítica del cronograma
 
