@@ -21,7 +21,7 @@
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
   - [[07c-Proceso-Integración-y-pruebas-del-sistema]]
-  - [[07d-Proceso-Aseguramiento-de-la-calidad]]
+  - [[07d-Proceso-Ananlisis-y-defibicion-de-requisitos]]
   - _(agregar aquí cada proceso caracterizado: 07c-Proceso-Nombre, 07d-Proceso-Nombre, ... mínimo tres)_
 - Paso 8:
   - [[08a-PMP]]
