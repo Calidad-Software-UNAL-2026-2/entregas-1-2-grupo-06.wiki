@@ -15,8 +15,8 @@ Registren aquí el reparto antes de empezar.
 |Juan Mateo Mayorga | Paso 5 — gestión de riesgos |
 |Tomás Ospina | Paso 6 — estimación, cronograma y presupuesto |
 |Alejandro Pérez | Paso 7 — proceso 1: Integración-y-pruebas-del-sistema |
-|Andrés Felipe Muñoz | Paso 7 — proceso 2: |
-|Tomás Ospina | Paso 7 — proceso 3: |
+|Andrés Felipe Muñoz | Paso 7 — proceso 2: Análisis-de-requisitos |
+|Tomás Ospina | Paso 7 — proceso 3: Diseño-de-arquitectura|
 
 ## Estado de la entrega
 
