@@ -22,7 +22,7 @@
   - [[07b-Molde-Caracterizacion-Proceso]]
   - [[07c-Proceso-Integración-y-pruebas-del-sistema]]
   - [[07d-Proceso-Analisis-y-definicion-de-requisitos]]
-  - _(agregar aquí cada proceso caracterizado: 07c-Proceso-Nombre, 07d-Proceso-Nombre, ... mínimo tres)_
+  - [[07e-Proceso-Analisis-y-definicion-de-requisitos]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]
