@@ -22,7 +22,7 @@
   - [[07b-Molde-Caracterizacion-Proceso]]
   - [[07c-Proceso-Integración-y-pruebas-del-sistema]]
   - [[07d-Proceso-Analisis-y-definicion-de-requisitos]]
-  - [[07e-Proceso-Analisis-y-definicion-de-requisitos]]
+  - [[07e-Proceso-Diseño-de-arquitectura-y-componentes]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]
