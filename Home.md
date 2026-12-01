@@ -34,10 +34,10 @@ Registren aquí el reparto antes de empezar.
 | 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ✅ |
 | 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ✅ |
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ |
-| 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ⬜ |
+| 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ |
 | 7 | Caracterización de proceso 1 | Páginas [[07c-Proceso-Integración-y-pruebas-del-sistema]] | ✅ |
-| 7 | Caracterización de proceso 2 | Páginas `07c-Proceso-<Nombre>`, ... (ver menú lateral) | ⬜ |
-| 7 | Caracterización de proceso 3 | Páginas `07c-Proceso-<Nombre>`, ... (ver menú lateral) | ⬜ |
+| 7 | Caracterización de proceso 2 | Páginas [[07d-Proceso-Analisis-y-definicion-de-requisitos]] | ⬜ |
+| 7 | Caracterización de proceso 3 | Páginas [[07e-Proceso-Diseño-de-arquitectura-y-componentes]] | ⬜ |
 | 8 | PMP | [[08a-PMP]] | ⬜ |
 | 8 | Contrato | [[08b-Contrato]] | ⬜ |
 
