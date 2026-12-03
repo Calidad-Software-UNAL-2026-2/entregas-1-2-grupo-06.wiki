@@ -10,7 +10,7 @@ Seleccione **como mínimo tres (3)** de las ocho características, teniendo en c
 
 | Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
 |---|---|---|---|
-| Adecuación funcional | | | |
+| Adecuación funcional |Si |FinAnalyze debe proporcionar resultados financieros correctos y proyecciones confiables. La exactitud de los indicadores y resultados constituye una necesidad central del producto (#47, #59). |[CAR-01]|
 | Eficiencia de desempeño | | | |
 | Compatibilidad | | | |
 | Usabilidad | | | |
