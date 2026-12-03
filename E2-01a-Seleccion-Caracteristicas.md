@@ -17,7 +17,7 @@ Seleccione **como mínimo tres (3)** de las ocho características, teniendo en c
 | Fiabilidad |Si|El sistema debe mantener su disponibilidad, recuperarse ante fallos y garantizar la continuidad y entrega correcta de las alertas financieras (#11, #17, #37, #67)|[CAR-05]|
 | Seguridad |Si|FinAnalyze procesa información financiera y datos personales, por lo que necesita autenticación, control de acceso, protección de información y cumplimiento de requisitos de privacidad (#16, #26, #27, #68, #70)|[CAR-06]|
 | Mantenibilidad |Si|El producto debe permitir realizar modificaciones y actualizaciones sin generar dificultades excesivas, facilitando su evolución y corrección (#69)|[CAR-07]|
-| Portabilidad |No|No se identifican necesidades suficientemente sustentadas de instalación, traslado o adaptación del producto a diferentes entornos de hardware, software o infraestructura. El riesgo asociado a la disponibilidad de los servicios cloud (#73) se relaciona principalmente con la continuidad del servicio, no con la portabilidad del producto|[CAR-08]|
+| Portabilidad |No|No se identifican necesidades suficientemente sustentadas de instalación, traslado o adaptación del producto a diferentes entornos de hardware, software o infraestructura. El riesgo asociado a la disponibilidad de los servicios cloud (#73) se relaciona principalmente con la continuidad del servicio, no con la portabilidad del producto|-|
 
 > **Nota sobre los nombres de la Entrega 1:** el formulario de RNF no usaba exactamente los nombres de la norma. Ubique cada RNF en la característica de la ISO/IEC 25010:2011 que corresponda.
 
