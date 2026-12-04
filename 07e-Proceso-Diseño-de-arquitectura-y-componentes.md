@@ -1,33 +1,76 @@
-# Paso 7b — Molde de Caracterización de Proceso
+# Paso 7e — Proceso Diseño de arquitectura y componentes
 
 > **Tipo de documento:** plantilla. **No se modifica esta página**: se deja intacta como referencia. Por cada proceso seleccionado en la tabla consolidada de [[07a-Aplicacion-Normativa]], cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, `07e-...`), copie en ella el contenido de este molde, complételo para ese proceso específico, y enlácela desde la tabla de 07a y desde `_Sidebar.md`.
 
 ---
-
+ 
 ## 1. Identificación del proceso
-
-- **Nombre del proceso:**
-- **Relacionado con (de la tabla de selección de 07a):** Calidad / Riesgos / Ruta crítica
-- **Justificación de la selección:** _(la misma que quedó registrada en la tabla consolidada de 07a)_
-
+ 
+- **Nombre del proceso:** Diseño de arquitectura y componentes.
+- **Responsable (líder del proceso):** Tomás Ospina.
+- **Relacionado con (de la tabla de selección de 07a):** Calidad, riesgos y ruta crítica.
+- **Justificación de la selección:** Se selecciona porque define la estructura técnica del sistema, la distribución de responsabilidades entre frontend y backend y los mecanismos de integración. Sus decisiones influyen directamente en el rendimiento, la disponibilidad, la seguridad, la interoperabilidad y la mantenibilidad. Un diseño inadecuado puede aumentar los riesgos técnicos y retrasar las actividades de implementación e integración.
+- **Evidencia en 07a:** RNF-01, 02, 03, 07, 08, 09, 10, 11, 12, 13, 17, 18, 19, 21, 22 y 23 (tabla 1.1); riesgos RSG-01, 02, 03 y 04 (tabla 1.2); actividades ACT-02, 05, 16, 27 y 35 (tabla 1.3).
+- **Relación con 07d:** recibe como entrada la línea base de requisitos de [[07d-Proceso-Analisis-y-definicion-de-requisitos]] y completa lo que allí quedó acotado (asignación de requisitos a componentes y especificación de interfaces).
+ 
 ## 2. Caracterización según ISO/IEC/IEEE 12207:2017
-
+ 
 > **Es obligatorio citar textualmente cada cláusula seleccionada.**
-
+ 
 | Actividad / tarea de la norma | Decisión | Justificación |
 |---|---|---|
-| | "..." | |
-
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.a.1 "Review pertinent information and identify key drivers of the architecture." | Aplica totalmente | Los impulsores son los RNF críticos (rendimiento, disponibilidad, seguridad, interoperabilidad, mantenibilidad), la restricción tecnológica de 04b (Python, JavaScript, D3.js, SQL) y los riesgos RSG-01 a RSG-04. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.a.2 "Identify stakeholder concerns." | Aplica parcialmente | Se toman las preocupaciones ya registradas en los actores y necesidades (02b, 02d) y en los RNF; no se identifican interesados adicionales (contexto académico). |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.c.1 "Define the software system context and boundaries in terms of interfaces and interactions with external entities." | Aplica totalmente | Delimita FinAnalyze frente al ERP, el sistema contable, la plataforma de comercio electrónico y pasarela de pagos y el servicio de correo (02e), sin reemplazarlos (04b). |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.c.2 "Identify architectural entities and relationships between entities that address key stakeholder concerns and critical software system requirements." | Aplica totalmente | Define la arquitectura general y la organización de los componentes: frontend, backend, base de datos y servicios de integración, con sus relaciones. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.c.3 "Allocate concepts, properties, characteristics, behaviors, functions, or constraints that are significant to architecture decisions of the software system to architectural entities." | Aplica totalmente | Asigna los requisitos que condicionan la arquitectura (p. ej. RNF-01 de tiempo de respuesta y RNF-22 de alertas) a los componentes responsables; completa el SP 2.2 de RD que 07d dejó acotado. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.d.2 "Define the interfaces and interactions among the software system elements and external entities." | Aplica totalmente | Es «especificar las interfaces de comunicación» del mapa de procesos (03a): contrato entre frontend y backend y con los sistemas externos. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.d.3 "Partition, align and allocate requirements to architectural entities and system elements." | Aplica totalmente | Garantiza que cada RF y RNF de la línea base tenga un componente que lo atienda (separación frontend/backend). |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.d.5 "Define principles for the software system design and evolution." | Aplica totalmente | Fija principios como la separación frontend/backend, la validación de datos de entrada y la sustitución de componentes, que facilitan la mantenibilidad y los cambios en menos de 24 h. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.e.2 "Assess each candidate architecture against stakeholder concerns using evaluation criteria." | Aplica parcialmente | Se comparan pocas alternativas (p. ej. una cola de tareas con caché frente a sincronización directa para RSG-01) con criterios basados en los RNF; sin un marco formal de evaluación. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.e.3 "Select the preferred architecture(s) and capture key decisions and rationale." | Aplica totalmente | Cada decisión (alternativa elegida y razón) se registra en la wiki y en Issues, y se vincula con el riesgo o RNF que la motiva. |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.e.4 "Establish the architecture baseline of the selected architecture." | Aplica totalmente | La arquitectura aprobada se versiona como línea base (ACT-02 y su refinamiento en cada incremento). |
+| **6.4.4 Architecture Definition process**<br>6.4.4.3.f.6 "Maintain traceability of the architecture." | Aplica totalmente | Enlaza elementos de arquitectura con requisitos, riesgos y diseño de componentes. |
+| **6.4.5 Design Definition process**<br>6.4.5.3.a.2 "Select and prioritize design principles and design characteristics." | Aplica totalmente | Prioriza características de diseño según los RNF: capacidad y rendimiento, disponibilidad, tolerancia a fallos y facilidad de prueba. |
+| **6.4.5 Design Definition process**<br>6.4.5.3.b.1 "Transform architectural and design characteristics into the design of software system elements." | Aplica totalmente | Produce el diseño de componentes de cada incremento (ACT-16, 27 y 35). |
+| **6.4.5 Design Definition process**<br>6.4.5.3.b.3 "Examine design alternatives and feasibility of implementation." | Aplica parcialmente | Se examina la viabilidad de las soluciones de riesgo (cola de tareas y caché; capa de validación de datos) en el tiempo y con el equipo disponibles. |
+| **6.4.5 Design Definition process**<br>6.4.5.3.b.4 "Refine or define the interfaces among the software system elements and with external entities." | Aplica totalmente | Refina la especificación de interfaces definida en la arquitectura (formatos de datos, servicios del backend, conexión con el ERP y el servicio de correo). |
+| **6.4.5 Design Definition process**<br>6.4.5.3.b.5 "Establish the design artifacts." | Aplica totalmente | Entrega el modelo de datos (diseño de la base SQL), las especificaciones de interfaces y el diseño de componentes, que son las salidas del mapa de procesos. |
+| **6.4.5 Design Definition process**<br>6.4.5.3.c.3 "Assess each candidate alternative against criteria developed from expected design characteristics and element requirements to determine suitability for the intended application." | Aplica parcialmente | Para bibliotecas y servicios (p. ej. Pydantic, D3.js, Celery/Redis, API de Gmail) se evalúa su idoneidad frente a los requisitos y se prefiere la reutilización de componentes de código abierto sobre el desarrollo propio. |
+| **6.4.5 Design Definition process**<br>6.4.5.3.d.1 "Capture the design and rationale." | Aplica totalmente | El diseño y su justificación se documentan en la wiki (documentación técnica de 04b). |
+| **6.4.5 Design Definition process**<br>6.4.5.3.d.2 "Establish traceability between the detailed design elements, the system/software requirements, and the architectural entities of the software system architecture." | Aplica totalmente | Cada elemento de diseño se vincula a los requisitos de 07d y a la entidad de arquitectura a la que pertenece. |
+| **6.4.5 Design Definition process**<br>6.4.5.3.d.4 "Provide key artifacts and information items that have been selected for baselines." | Aplica totalmente | Cada incremento cierra con una línea base de diseño. |
+| 6.4.4.3.a.3 a a.6, c.4 a c.6, d.1, d.4, e.1, f.1 a f.5 y f.7; 6.4.5.3.a.1, a.3, a.4, b.2, c.1, c.2, c.4, d.3 | No aplican | Se omiten el marco formal de arquitectura (viewpoints 42010), la gobernanza formal y la evaluación formal de varias alternativas, por el tamaño del proyecto. Las tareas de diseño omitidas se cubren de forma informal en las aplicadas. |
+ 
 ## 3. Caracterización según CMMI
-
+ 
 > **Es obligatorio citar textualmente cada cláusula seleccionada.**
-
+ 
 | Área de proceso / objetivo / práctica | Decisión | Justificación |
 |---|---|---|
-| | "..." | |
-
+| **Área de Proceso: Solución Técnica (TS)**<br>- *SG 1 Seleccionar Soluciones:* "Soluciones para el producto o para sus componentes son seleccionadas."<br>- *SP 1.1* Desarrollar Soluciones Alternativas y Criterios de Selección. *SP 1.3* Seleccionar Soluciones. | Aplica parcialmente | Se aplican SP 1.1 y SP 1.3 con pocas alternativas y criterios basados en los RNF. No se aplica SP 1.2 (evolucionar conceptos operacionales y escenarios), coherente con 07d. |
+| **Área de Proceso: Solución Técnica (TS)**<br>- *SG 2 Desarrollar el Diseño:* "Se diseñan el producto y sus componentes."<br>- *SP 2.1* Diseñar el Producto y las Componentes. *SP 2.2* Desarrollar un Paquete Técnico de Datos. *SP 2.3* Diseñar Interfaces. | Aplica totalmente | Es el núcleo del proceso: arquitectura, modelo de datos, diseño de componentes e interfaces entre frontend, backend y sistemas externos. |
+| **Área de Proceso: Solución Técnica (TS)**<br>- *SP 2.4* Realizar Análisis de Construir, Reusar o Comprar. | Aplica parcialmente | Se decide qué componentes reutilizar (bibliotecas y servicios existentes) y cuáles construir, de forma informal. |
+| **Área de Proceso: Solución Técnica (TS)**<br>- *SG 3 Implementar el Diseño del Producto* | No aplica | La construcción pertenece a los procesos de implementación del backend y del frontend. |
+| **Área de Proceso: Análisis y Toma de Decisiones (DAR)**<br>- *SG 1 Evaluar Alternativas:* "Las decisiones están basadas en la evaluación de alternativas usando criterios establecidos." | Aplica parcialmente | Respalda el registro de decisiones y su justificación (ISO 6.4.4.3.e.3) en las decisiones de arquitectura de mayor impacto (p. ej. las ligadas a RSG-01 y RSG-03); no se formaliza un proceso completo de decisión. |
+| **Área de Proceso: Administración de Requerimientos (REQM)**<br>- *SP 1.4* Mantener la trazabilidad bidireccional de los requerimientos. | Aplica totalmente | Extiende la trazabilidad de 07d hasta el diseño. |
+| **Objetivo Genérico: GG 2 Institucionalizar un proceso administrado**<br>- GP 2.2 Planificar el proceso. GP 2.3 Proveer Recursos. GP 2.4 Asignar responsabilidades. GP 2.6 Administrar la configuración. GP 2.7 Identificar e involucrar a los interesados. GP 2.8 Monitorear y controlar los procesos. | Aplica totalmente (GP 2.2, 2.3, 2.4, 2.6 y 2.7) / parcialmente (GP 2.8) | Mismas prácticas y criterios que en 02a y 07d. Se omiten GP 2.1, 2.5, 2.9 y 2.10. |
+| **Objetivo Genérico: GG 3 Institucionalizar un proceso definido** | No aplica | Fuera del alcance (igual que en 07d). |
+ 
 ## 4. Narrativa de implementación consolidada
-
-Una vez caracterizado el proceso, redacte aquí una única narrativa que **integre absolutamente todas las cláusulas normativas seleccionadas** (ISO y CMMI, de todos los procesos), a modo de historia con un ejemplo práctico de implementación — de la misma forma en que se hizo en [[02a-Tailoring-Normativo-Requisitos]] y en [[04a-Tailoring-Normativo-Planificacion-Proyecto]].
-
--
+ 
+**Responsable y planificación.** Tomás Ospina lidera el proceso con el equipo de desarrollo (GP 2.4). Se planifica con ACT-02, 05, 16, 27 y 35 (GP 2.2) y se monitorea en GitHub Projects (GP 2.8). Los recursos son la documentación de requisitos, Python, JavaScript, D3.js, SQL y herramientas de modelado y documentación (GP 2.3). La wiki y los Issues conservan el historial como control de configuración (GP 2.6) y el docente o monitor hace de interesado (GP 2.7).
+ 
+**Entradas.** El proceso recibe los RF y RNF, los módulos, las restricciones técnicas y las tecnologías seleccionadas, es decir, la línea base producida por el proceso 07d.
+ 
+**Definir la arquitectura general.** El equipo comienza por «Review pertinent information and identify key drivers of the architecture.» (ISO 12207:2017, § 6.4.4.3.a.1): los impulsores son el tiempo de respuesta de 2 s (RNF-01), los 1000 usuarios (RNF-02), la tecnología de 04b y los riesgos RSG-01 a RSG-04. Con «Identify stakeholder concerns.» (§ 6.4.4.3.a.2) toma las preocupaciones ya registradas. Sigue «Define the software system context and boundaries in terms of interfaces and interactions with external entities.» (§ 6.4.4.3.c.1), que fija la frontera con el ERP, el sistema contable, la pasarela de pagos y el correo. Luego «Identify architectural entities and relationships between entities that address key stakeholder concerns and critical software system requirements.» (§ 6.4.4.3.c.2) define frontend, backend, base de datos y servicios de integración. Esto se apoya en «Diseñar el Producto y las Componentes» (CMMI TS SP 2.1), según el objetivo «Se diseñan el producto y sus componentes.» (TS SG 2).
+ 
+**Seleccionar soluciones.** Para cada decisión crítica el equipo plantea alternativas y criterios, con «Desarrollar Soluciones Alternativas y Criterios de Selección» (CMMI TS SP 1.1), y aplica «Assess each candidate architecture against stakeholder concerns using evaluation criteria.» (§ 6.4.4.3.e.2). Ejemplo: para el riesgo RSG-01 (latencia de sincronización con el ERP), se compara la sincronización directa con una cola de tareas con caché, y se elige esta última por el umbral de 5 minutos de la necesidad N-4. Con «Select the preferred architecture(s) and capture key decisions and rationale.» (§ 6.4.4.3.e.3), «Seleccionar Soluciones» (CMMI TS SP 1.3) y el objetivo «Soluciones para el producto o para sus componentes son seleccionadas.» (TS SG 1) se registra la elección y su razón, siguiendo «Las decisiones están basadas en la evaluación de alternativas usando criterios establecidos.» (DAR SG 1). De igual forma, la continuidad ante caídas de la nube (RSG-03) y la validación de datos del cliente (RSG-04) se resuelven con decisiones de arquitectura documentadas.
+ 
+**Separar frontend y backend y especificar interfaces.** El equipo asigna requisitos con «Allocate concepts, properties, characteristics, behaviors, functions, or constraints that are significant to architecture decisions of the software system to architectural entities.» (§ 6.4.4.3.c.3) y «Partition, align and allocate requirements to architectural entities and system elements.» (§ 6.4.4.3.d.3); por ejemplo, el RNF-22 se asigna al componente de alertas del backend. Se establecen los principios con «Define principles for the software system design and evolution.» (§ 6.4.4.3.d.5) y se especifican las interfaces con «Define the interfaces and interactions among the software system elements and external entities.» (§ 6.4.4.3.d.2) y «Diseñar Interfaces» (CMMI TS SP 2.3).
+ 
+**Diseñar los componentes y el modelo de datos.** Con «Select and prioritize design principles and design characteristics.» (ISO 12207:2017, § 6.4.5.3.a.2) se priorizan las características de diseño; con «Transform architectural and design characteristics into the design of software system elements.» (§ 6.4.5.3.b.1) se diseñan los componentes; con «Examine design alternatives and feasibility of implementation.» (§ 6.4.5.3.b.3) se comprueba la viabilidad, y con «Assess each candidate alternative against criteria developed from expected design characteristics and element requirements to determine suitability for the intended application.» (§ 6.4.5.3.c.3) y «Realizar Análisis de Construir, Reusar o Comprar» (CMMI TS SP 2.4) se decide qué reutilizar (p. ej. Pydantic o Celery/Redis) y qué construir. Se refinan las interfaces con «Refine or define the interfaces among the software system elements and with external entities.» (§ 6.4.5.3.b.4) y se producen los artefactos con «Establish the design artifacts.» (§ 6.4.5.3.b.5) y «Desarrollar un Paquete Técnico de Datos» (CMMI TS SP 2.2): el modelo de datos SQL, la especificación de interfaces y el diseño de componentes.
+ 
+**Registrar, trazar y establecer la línea base.** El diseño se documenta con «Capture the design and rationale.» (§ 6.4.5.3.d.1); la trazabilidad se mantiene con «Maintain traceability of the architecture.» (§ 6.4.4.3.f.6), «Establish traceability between the detailed design elements, the system/software requirements, and the architectural entities of the software system architecture.» (§ 6.4.5.3.d.2) y «Mantener la trazabilidad bidireccional de los requerimientos» (CMMI REQM SP 1.4). Cierra el incremento con «Establish the architecture baseline of the selected architecture.» (§ 6.4.4.3.e.4) y «Provide key artifacts and information items that have been selected for baselines.» (§ 6.4.5.3.d.4), versionados en la wiki (GP 2.6).
+ 
+**Salidas.** El proceso entrega el diseño de la arquitectura, el modelo de datos, la especificación de las interfaces de comunicación y el diseño de componentes, que son las entradas de la implementación del backend y del frontend y de la integración y pruebas (07c).
