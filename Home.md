@@ -6,7 +6,7 @@ para navegar entre secciones.
 ## Equipo y liderazgo de los ejercicios de *tailoring*
 
 Cada integrante debe liderar y poder defender al menos un ejercicio de 
-*tailoring* (ISO/IEC/IEEE 12207 y CMMI)
+*tailoring* (ISO/IEC/IEEE 12207 y CMMI).
 Al ser cuatro integrantes, Tomás Ospina lidera dos. Los
 ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
 Registren aquí el reparto antes de empezar.
