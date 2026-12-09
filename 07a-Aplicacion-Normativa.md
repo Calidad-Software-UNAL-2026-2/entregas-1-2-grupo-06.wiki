@@ -54,6 +54,27 @@ Aseguramiento de la calidad | ACT-42 | Verifica los requisitos no funcionales tr
 
 ## 2. Selección consolidada (mínimo 3, principio de Pareto)
 
+Conteo de las tres tablas anteriores (cuántos RNF, riesgos y actividades críticas toca cada proceso):
+ 
+| Proceso | RNF | Riesgos | Actividades críticas | Total |
+|---|---|---|---|---|
+| **Integración y pruebas del sistema** | 23 | 4 | 5 | **32** |
+| **Análisis y definición de requisitos** | 23 | 2 | 5 | **30** |
+| Implementación del backend | 19 | 3 | 4 | 26 |
+| **Diseño de arquitectura y componentes** | 16 | 4 | 5 | **25** |
+| Pruebas del backend | 17 | 3 | 4 | 24 |
+| Aseguramiento de la calidad | 23 | 0 | 1 | 24 |
+| Despliegue y transición | 10 | 1 | 4 | 15 |
+| Implementación del frontend | 9 | 1 | 4 | 14 |
+| Gestión de infraestructura y herramientas | 8 | 2 | 0 | 10 |
+| Gestión y dirección del proyecto | 0 | 3 | 5 | 8 |
+| Gestión de riesgos | 0 | 5 | 0 | 5 |
+| Gestión de decisiones y cambios | 0 | 0 | 4 | 4 |
+| Planificación, seguimiento y gestión de la configuración | 0 | 2 | 0 | 2 |
+| **Total** | | | | **219** |
+  
+> Los tres procesos seleccionados concentran 87 de las 219 relaciones (el 39,7 %). La selección no sigue solo el orden del conteo: se escogieron los procesos que aparecen con peso alto en **las tres dimensiones a la vez** (calidad, riesgos y ruta crítica), que es donde un fallo tiene más probabilidad de ser causa raíz. Implementación del backend (26) supera a Diseño de arquitectura y componentes (25) en el total, pero Diseño toca más riesgos (4 frente a 3) y más actividades críticas (5 frente a 4), y es anterior en la secuencia: los defectos de arquitectura y de interfaces se propagan a la implementación y a las pruebas, mientras que los de implementación quedan cubiertos por las pruebas del backend y por el proceso de integración y pruebas, que sí se selecciona. Aseguramiento de la calidad (24) tiene el máximo de RNF, pero ningún riesgo y solo una actividad crítica. El principio de pareto no se había aplicado inicialmente debido a la intervención del monitor para la facilitación del proceso de selección, sin embargo, se realizó la tabla para justificar la selección.
+
 A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
 
 |Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección
