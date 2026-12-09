@@ -35,6 +35,8 @@
 
 ## 4. Narrativa de implementación consolidada
 
+**Responsable, recursos y entradas.** El proceso lo lidera Alejandro Pérez con el equipo de desarrollo (GP 2.4). Se planifica con las actividades ACT-12, 23, 31, 39 y 42 (GP 2.2) y su avance se sigue en GitHub Projects (GP 2.8). Cuenta con el entorno de pruebas, las herramientas de integración y de pruebas, GitHub y la documentación del sistema (GP 2.3); sus resultados quedan versionados (GP 2.6) y el docente o monitor actúa como interesado (GP 2.7). Recibe como entradas el backend verificado, el frontend implementado, las interfaces de comunicación, los requisitos funcionales y no funcionales y sus criterios de aceptación.
+
 Durante la ejecución del ciclo de vida iterativo e incremental de FinAnalyze, el proceso de "Integración y pruebas del sistema" actuará como la principal barrera de calidad antes de avanzar al despliegue, asegurando que las piezas construidas trabajen en conjunto, cumplan los parámetros técnicos y solucionen el problema del cliente. Para estructurar este proceso, el equipo ejecutará las siguientes actividades normativas de forma secuencial:
 
 Primero, el equipo procederá a «Successively integrate software system element configurations until the complete system is synthesized» (ISO 12207:2017, § 6.4.8.3.b), aplicando de forma equivalente la práctica de «Ensamblar las Componentes del Producto» (CMMI PI SP 3.2). En términos prácticos, esto significa acoplar el backend construido en Python, la base de datos SQL y el frontend interactivo en D3.js dentro de un mismo entorno de staging, consolidando así los módulos del sistema como una versión candidata.
