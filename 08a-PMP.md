@@ -231,3 +231,180 @@ Cada capacitación termina con una prueba práctica sencilla. La meta es que el 
 El costo de personal es el único componente: no hay viajes ni compras de licencias.
  
 **5.2.5 Plan de adquisiciones.** No se prevén adquisiciones. El alcance excluye bienes y servicios de terceros y el desarrollo se apoya en herramientas gratuitas o de código abierto, por lo que no hay contratos de compra, proveedores que seleccionar ni plazos de entrega. Si durante la ejecución aparece una necesidad (por ejemplo, un servicio de alojamiento de pago), se tratará como un cambio de alcance y presupuesto con el procedimiento de la cláusula 6.2.
+
+# Plan de Gestión del Proyecto (PMP) — FinAnalyze (parte 2)
+ 
+> Continúa la parte 1. Cubre las cláusulas 6 a 9 y el cierre del documento (materia final y brechas declaradas). Los umbrales y las frecuencias marcados como «de referencia» son propuestas del equipo para esta simulación académica.
+ 
+## 6. Evaluación y control del proyecto
+ 
+### 6.1 Plan de gestión de requisitos
+Los requisitos viven como Issues: cada módulo es un Issue padre y cada requisito funcional o no funcional un sub-issue, con criterios de aceptación y, para los no funcionales, métrica y umbral. La línea base de requisitos se congela al iniciar el proyecto (ACT-01) y se refina al comienzo de cada incremento (ACT-04, 15, 26 y 34).
+ 
+Un cambio a un requisito se pide mediante un Issue de cambio que indica qué cambia, por qué y quién lo solicita. Antes de decidirlo, el responsable del proceso de requisitos (Andrés Felipe Muñoz) hace un análisis de impacto sobre el alcance, la calidad, el cronograma, el presupuesto, los recursos y los riesgos, apoyado en la trazabilidad. La trazabilidad es bidireccional: necesidad de negocio o de interesado, requisito, módulo, diseño, pruebas. Decide el equipo por consenso; si el cambio modifica el alcance, un hito o el presupuesto, lo aprueba además el docente o monitor. Las técnicas de control son la trazabilidad, el análisis de impacto, las revisiones y el prototipado de interfaces. Un requisito cambiado se mide y se informa en la revisión del hito siguiente.
+ 
+### 6.2 Plan de control de cambios del alcance
+El alcance está definido en la declaración de alcance. Se detecta trabajo fuera de alcance cuando una actividad, un Issue o una petición no se puede rastrear hasta un requisito aprobado, una necesidad o un objetivo, o cuando cae en una exclusión (reemplazar el ERP, registrar transacciones, ejecutar movimientos de dinero, aplicaciones móviles nativas, soporte posterior a la entrega). Si se detecta, se frena y se registra como solicitud de cambio, que sigue el procedimiento de la cláusula 6.1. Si se acepta, se actualizan la declaración de alcance, la EDT, el cronograma, el presupuesto y los riesgos en una nueva versión de este plan. Si se rechaza, el Issue se cierra con su justificación.
+ 
+### 6.3 Plan de control del cronograma
+Cada actividad es un Issue con fechas planificadas en la vista «Roadmap» del Project, y su avance se actualiza al menos una vez por semana. Para medir el avance se usa el valor ganado: el valor planificado sale de la curva S, y el valor ganado es el presupuesto de las actividades completadas. El índice de desempeño del cronograma (SPI) se calcula cada semana y al cierre de cada hito. Como umbral de referencia, un SPI menor a 0,9, o cualquier atraso en una actividad de la ruta crítica, obliga a analizar la causa y a decidir una acción correctiva.
+ 
+Las acciones correctivas son, en orden: reasignar tareas entre integrantes, aplazar al incremento siguiente los requisitos de menor prioridad del incremento en curso, y consumir parte de la reserva de cronograma de 3,8 semanas. Si no alcanzan, se replanifica con el docente. Al cierre de cada incremento se revisa el plan (ACT-14, 25, 33 y 41) y se reestiman los incrementos siguientes. Cada hito se evalúa con criterios objetivos: todas sus actividades cerradas, los requisitos del incremento con sus criterios de aceptación verificados y los umbrales de calidad medidos. Casi toda la ruta es crítica (36 de 43 actividades), por lo que el seguimiento es estrecho.
+ 
+### 6.4 Plan de control del presupuesto
+El costo real se calcula con las horas efectivamente trabajadas por actividad, registradas semanalmente, multiplicadas por la tarifa de referencia de $45.000 por hora-persona. Se compara con la curva S y se informa cada semana y al cierre de cada hito, con el índice de desempeño del costo (CPI). Como umbral de referencia, un CPI menor a 0,9 obliga a analizar la desviación y a decidir una acción (reducir alcance, reestimar o usar reservas).
+ 
+| Reserva | Cuándo se usa | Quién la autoriza |
+|---|---|---|
+| Contingencia ($14.911.875, parte de la línea base) | Cuando se materializa un riesgo registrado (RSG-01 a RSG-05) | Responsable del presupuesto (Tomás Ospina) con aviso al equipo |
+| Gestión ($8.201.531, fuera de la línea base) | Riesgos no identificados o cambios aprobados de alcance | Solo el docente o monitor |
+ 
+Como no hay pagos reales, el costo es simulado: se mide en horas y se valora con la tarifa de referencia.
+ 
+### 6.5 Plan de aseguramiento de la calidad
+La calidad del producto se define con los 23 requisitos no funcionales y sus umbrales, y se controla con la verificación y la validación del proceso de integración y pruebas del sistema, además de las revisiones por pares (cláusulas 8.6 a 8.9). La calidad del trabajo se controla con la revisión cruzada: ningún artefacto se aprueba sin que lo revise otro integrante distinto de su autor.
+ 
+*Evaluación de proveedores.* Los servicios externos que usa el producto o el proyecto (la API de Gmail para las alertas, la nube de AWS del entorno de pruebas y los servicios de código abierto) se evalúan antes de depender de ellos con estos criterios: disponibilidad y acuerdo de nivel de servicio, compatibilidad técnica con el diseño, documentación, costo y cumplimiento de la protección de datos (Ley 1581 de 2012). Durante la ejecución se vigila su disponibilidad con verificaciones de salud (*health checks*), y un incumplimiento se registra como desviación de calidad en un Issue.
+ 
+### 6.6 Planes de gestión de subcontratistas
+No se subcontrata ningún trabajo: el equipo desarrolla el producto completo y los servicios de terceros se usan como proveedores estándar y no como subcontratistas que aporten productos de trabajo. Por eso no hay criterios de selección ni planes de subcontrato. Si en el futuro se subcontratara algo, se tendría que redactar un plan con los mismos controles de esta cláusula y un cambio de alcance y presupuesto.
+ 
+### 6.7 Plan de cierre del proyecto
+El cierre se ejecuta en las últimas semanas del cronograma, después de la entrega de la versión V4 (19/04/2027), con las actividades ACT-41 a ACT-43.
+ 
+| Elemento | Plan |
+|---|---|
+| Reasignación del personal | El equipo es académico y se libera al terminar el curso: cada integrante conserva acceso al repositorio y a la documentación |
+| Archivo de materiales | Se etiqueta la versión final en el repositorio, se conserva la wiki y se exportan los Issues, el Project y las hojas de cálculo del plan |
+| Reunión de cierre | Sesión de todo el equipo para revisar lo aprendido: qué funcionó, qué no y qué se haría distinto |
+| Informe final | Documento con las lecciones aprendidas y el análisis de objetivos: cumplimiento de las metas del proyecto (reducir en 50 % el tiempo de análisis, mejorar en 30 % la precisión, latencia menor a 5 minutos, alertas), de los umbrales de calidad, del cronograma y del presupuesto frente a la línea base |
+ 
+## 7. Entrega del producto
+El producto se entrega por incrementos, uno por cada hito de versión (V1 a V4). En cada uno, las actividades de despliegue y transición (ACT-13, 24, 32 y 40) preparan el entorno de destino y entregan la versión aprobada tras la integración y pruebas del incremento. Antes de entregar, la versión debe haber pasado las pruebas contra los criterios de aceptación y haber alcanzado los umbrales de calidad de sus módulos; el docente o monitor la acepta al cierre del hito.
+ 
+La información fluye así: el equipo de desarrollo entrega la versión aprobada, el responsable de integración y pruebas (Alejandro Pérez) certifica su estado y los demás integrantes preparan la documentación para el docente. La entrega es electrónica: el código se etiqueta con la versión en el repositorio y se despliega en el entorno de destino; no hay empaquetado ni envío físico. La documentación para el cliente incluye el manual de operación (instalación y utilización), la guía de mantenimiento (arquitectura, modelo de datos y API) y los materiales de capacitación de la cláusula 5.1.4. La entrega final (V4) agrupa toda la documentación y el cierre del proyecto.
+ 
+## 8. Planes de los procesos de apoyo
+ 
+### 8.1 Supervisión del proyecto y entorno de trabajo
+La coordinación del plan la ejerce [CONFIRMAR: quién actúa como coordinador o gerente del proyecto, porque la 16326 supone un rol de «gerente de proyecto»]. En el equipo cada proceso tiene un líder (cláusula 4.6.3). El equipo se reúne una vez por semana para revisar avance, bloqueos y riesgos, y reparte el trabajo de la semana con base en el Project. Las metas se fijan por actividad (fechas y criterios de aceptación) y por incremento. Las diferencias de opinión son bienvenidas y se resuelven con una decisión registrada (cláusula 8.2); si no hay acuerdo en una semana, se escala al docente o monitor. Los integrantes toman decisiones técnicas dentro de su proceso, y las que afectan alcance, hitos o presupuesto se tratan con el equipo y el docente.
+ 
+### 8.2 Gestión de decisiones
+ 
+| Categoría | Ejemplos | Quién decide | Cómo se registra |
+|---|---|---|---|
+| Técnicas | Arquitectura, tecnologías, reutilizar o construir | Líder del proceso con revisión del equipo | Wiki de diseño y Issues |
+| De alcance y cambios | Aceptar o rechazar un cambio de requisito | Equipo; docente si afecta alcance, hitos o presupuesto | Issue de cambio |
+| De riesgo | Estrategia de respuesta y uso de la contingencia | Responsable del riesgo con el equipo | Issue del riesgo |
+| De hitos | Aprobar el paso al siguiente incremento | Equipo y docente o monitor | Cierre del hito |
+| De costo | Uso de reservas | Ver cláusula 6.4 | Issue y wiki de presupuesto |
+ 
+La estrategia: se identifica la circunstancia (una evaluación, un compromiso técnico, un problema, un riesgo que supera el umbral o un nuevo hito), se plantean alternativas con criterios definidos, se eligen según su efecto en los requisitos, el costo y el plazo, y se registra la decisión con su razón. Cada decisión tiene un resultado esperado con criterio medible, y el responsable verifica su efecto en la siguiente revisión semanal. Los registros se conservan para auditar y aprender.
+ 
+### 8.3 Gestión de riesgos
+El riesgo se gestiona de forma continua con la ISO/IEC/IEEE 12207:2017 (6.3.4) y CMMI RSKM. Los riesgos se clasifican en tres categorías (técnicos y de arquitectura, de negocio y dominio, y de gestión y proyecto), se evalúan por probabilidad e impacto para obtener su severidad y se tratan con una de cuatro estrategias: evitar, mitigar, transferir o aceptar. Cada riesgo es un Issue con causa, efecto, responsable y plan de acción, y se prioriza en la vista «Registro de Riesgos».
+ 
+| Riesgo | Probabilidad / impacto | Estrategia | Responsable | Acción principal | Plan de contingencia de referencia |
+|---|---|---|---|---|---|
+| RSG-01 Latencia alta en la sincronización de datos con el ERP | Media / Alto | Mitigar | Juan Mateo Mayorga | Cola de tareas (Celery y Redis) y caché | Si la latencia supera 5 minutos, se reduce la frecuencia de sincronización y se habilita la importación manual de archivos |
+| RSG-02 Desviación en el algoritmo predictivo del flujo de caja | Media / Alto | Mitigar | Juan Mateo Mayorga | Intervalos de confianza y reentrenamiento | Si la precisión no mejora en 30 %, se muestra la proyección con su nivel de confianza y se reentrena con más historial |
+| RSG-03 Indisponibilidad de los servicios en la nube | Baja / Alto | Transferir | Alejandro Pérez | Acuerdo de nivel de servicio (99 %) y verificaciones de salud | Si hay caída, se redespliega en otra región o plataforma desde la versión etiquetada |
+| RSG-04 Incompatibilidad con las estructuras de datos del cliente | Alta / Medio | Evitar | Andrés Felipe Muñoz | Capa de saneamiento y validación con Pydantic | Se marcan los registros que no se pueden normalizar para que el cliente los corrija en origen |
+| RSG-05 Subestimación del esfuerzo del frontend | Media / Medio | Mitigar | Tomás Ospina | Interfaces precompiladas y prototipado rápido | Se reduce el alcance de personalización de la vista y se usa la reserva de contingencia |
+ 
+El seguimiento se hace en la reunión semanal y al cierre de cada hito: se revisa el estado de cada riesgo, se reevalúan su probabilidad e impacto, y se ajusta la respuesta. Un riesgo nuevo se registra como Issue y se comunica al equipo y al docente. El plan de reserva de contingencia está dimensionado con estos cinco riesgos.
+ 
+*Brecha declarada.* La norma sugiere considerar riesgos de relación con el adquirente, contractuales, de personal (disponibilidad y rotación) y de aceptación del producto. El registro actual no cubre esos temas. Al redactar el contrato se revisarán los riesgos contractuales y de aceptación.
+ 
+### 8.4 Gestión de la configuración
+Se controlan en GitHub: el código, las páginas de la wiki, los Issues, las hojas de cálculo y este plan. Se aplica un enfoque graduado: se controlan formalmente los artefactos esenciales para el costo, el cronograma, la funcionalidad y la calidad. Cada hito establece una línea base con una etiqueta de versión en el repositorio y una nota en la wiki, que avisa al equipo y al docente. Para cambiar un elemento bajo control se pide mediante un Issue y se integra con una solicitud de cambio (*pull request*) revisada por un integrante distinto del autor. El control formal de cambios está a cargo del equipo, que actúa como comité de control, con el docente para los cambios de línea base que afectan el alcance, los hitos o el presupuesto. El estado de cada elemento se lleva en el Project y en el historial de GitHub. Esto da sustento a los requisitos, porque cada cambio de requisito deja registro de quién, cuándo y por qué.
+ 
+### 8.5 Gestión de la información
+Se gestionan cinco tipos de información: técnica (requisitos, diseño y código), del proyecto (plan, cronograma, presupuesto y riesgos), organizacional, del acuerdo (contrato) y del usuario (datos financieros de la empresa). La información del proyecto se representa en la wiki, los Issues, el Project y hojas de cálculo; el código, en el repositorio. Cada tipo tiene un responsable (el líder del proceso correspondiente) y se registra, almacena y comparte en GitHub; al cierre se archiva (cláusula 6.7).
+ 
+*Protección.* Los datos personales y financieros se tratan conforme a la Ley 1581 de 2012. En el desarrollo y las pruebas se usan datos sintéticos o anonimizados, no datos reales de una empresa, y el acceso al repositorio se limita a los integrantes. El propio producto protege la información del cliente con autenticación de dos factores, encriptación de datos sensibles y control de acceso por roles. Al terminar el proyecto, los datos de prueba se eliminan.
+ 
+**8.5.1 Documentación.**
+ 
+| Documento | Plantilla o norma | Responsable | Revisor | Fecha de línea base |
+|---|---|---|---|---|
+| Requisitos (Issues) | Plantillas de requisito funcional y no funcional, BABOK v3 | Andrés Felipe Muñoz | Otro integrante | Inicio de cada incremento |
+| Arquitectura, modelo de datos e interfaces | Documentación de diseño de la wiki | Tomás Ospina | Otro integrante | Inicio de cada incremento |
+| Plan de gestión del proyecto | ISO/IEC/IEEE 16326:2009 | Equipo | Docente o monitor | 14/12/2026 y cada hito |
+| Pruebas y verificación | Resultados en Issues | Alejandro Pérez | Otro integrante | Cierre de cada hito |
+| Documentación de usuario y de operación | Guía de usuario y manual de operación | Equipo | Docente o monitor | Con cada versión |
+ 
+**8.5.2 Comunicación y publicidad.**
+ 
+| Interesado | Información | Medio | Frecuencia |
+|---|---|---|---|
+| Equipo | Avance, bloqueos, riesgos y decisiones | Reunión semanal, Project e Issues | Semanal |
+| Docente o monitor | Estado del plan, informe de cada hito, cambios de alcance y solicitudes de uso de reservas | Revisión de hito y wiki | En cada hito |
+| Empresa cliente (hipotética) | Versión entregada, documentación y capacitación | Entrega del incremento | En cada versión |
+ 
+Si un asunto no se resuelve en una semana, se escala al docente o monitor. La publicidad y el mercadeo del producto están fuera del alcance del proyecto.
+ 
+### 8.6 Aseguramiento de la calidad
+El aseguramiento garantiza que el proceso y el producto cumplan lo comprometido en los requisitos, este plan y las normas aplicadas. Se hace con análisis, inspecciones, revisiones por pares y verificaciones de la lista de control antes de cada hito. Se relaciona con los demás procesos así: la verificación y validación comprueban el producto (cláusula 8.9), las revisiones y auditorías evalúan los entregables (cláusula 8.8) y la gestión de configuración controla las líneas base (cláusula 8.4). Un incumplimiento se registra como un Issue y se sigue hasta cerrarlo.
+ 
+### 8.7 Medición
+ 
+| Necesidad de información | Medida | Fuente | Frecuencia |
+|---|---|---|---|
+| Avance del cronograma | SPI y actividades completadas | Project y curva S | Semanal |
+| Desempeño del costo | CPI y horas reales | Registro de horas | Semanal |
+| Calidad de requisitos | Porcentaje de requisitos aceptados | Issues | Por hito |
+| Calidad del producto | Defectos abiertos y cerrados | Issues | Por hito |
+| Cumplimiento de umbrales | Tiempo de respuesta, disponibilidad, SUS, precisión, tiempo de análisis, latencia de alertas y porcentaje de importación automática | Pruebas y mediciones del incremento | Por hito |
+| Estado de riesgos | Probabilidad, impacto y estado | Issues RSG | Por hito |
+ 
+Cada medida se valida con otro integrante antes de informarse y se usa para decidir (cláusula 8.2). Los datos siguen la información de medición de la ISO/IEC 15939.
+ 
+### 8.8 Revisiones y auditorías
+ 
+| Actividad | Cuándo | Participantes |
+|---|---|---|
+| Revisión de avance interna | Semanal | Equipo |
+| Revisión por pares | Antes de cada línea base y de cada solicitud de cambio | Autor y otro integrante |
+| Revisión de hito | Al cierre de HIT-0 a HIT-4 | Equipo y docente o monitor |
+| Auditoría interna de calidad | Antes de cada hito de versión, con lista de control | Un integrante que no lideró el proceso auditado |
+ 
+Ningún organismo externo aprueba o regula un producto del proyecto.
+ 
+### 8.9 Verificación y validación
+La verificación comprueba que el producto cumple los requisitos y la validación que sirve para su uso. El alcance abarca el sistema completo por incrementos: pruebas del backend, integración y pruebas del sistema y revisión de los umbrales de calidad (proceso de integración y pruebas del sistema). Las técnicas de verificación son la trazabilidad, las revisiones por pares y de hito, y el prototipado; las de validación, la prueba, la demostración, el análisis y la inspección, incluyendo flujos de usuario simulados. Se usan pruebas automatizadas con los marcos de prueba de Python y JavaScript. En cuanto a la independencia, quien desarrolla un componente no es quien lo verifica: los integrantes se revisan entre sí, y el docente o monitor valida cada versión al cierre de su hito.
+ 
+## 9. Planes adicionales
+La norma indica que los planes adicionales suelen documentarse en el plan de desarrollo de software (SDP) y en el plan de ingeniería de sistemas (SEMP). En este proyecto el SDP corresponde a la definición del ciclo de vida y a las páginas de caracterización de los procesos de requisitos, diseño e integración y pruebas. No hay SEMP, porque el producto es solo software, sin hardware que desarrollar.
+ 
+| Plan | Aplica | Dónde está |
+|---|---|---|
+| Seguridad y privacidad | Sí | Requisitos no funcionales de seguridad (autenticación de dos factores, encriptación, nivel 3 de seguridad); protección de datos en la cláusula 8.5 |
+| Instalación y despliegue | Sí | Cláusula 7 y actividades de despliegue |
+| Capacitación de usuarios | Sí | Cláusula 5.1.4 |
+| Integración | Sí | Proceso de integración y pruebas del sistema |
+| Conversión de datos | Parcial | Importación y normalización de datos del cliente (módulo de integración de datos); no hay migración de sistemas heredados |
+| Transición | Sí | Actividades de despliegue y transición de cada versión |
+| Mantenimiento y soporte | No | El soporte posterior a la entrega final está fuera del alcance; durante el proyecto, los cambios se atienden en menos de 24 horas |
+| Instalaciones o equipos especiales | No | No se requieren |
+ 
+## Materia final
+ 
+**Anexos.** El detalle de los artefactos que sustentan este plan está en la wiki y el repositorio del proyecto (alcance, requisitos, riesgos, estimación, presupuesto, cronograma y caracterización de procesos). Se citan solo como referencia: este plan los resume y es autosuficiente.
+ 
+**Índice.** Se omite, por ser opcional en la norma.
+ 
+## Brechas y limitaciones declaradas
+ 
+| Tema | Brecha o limitación |
+|---|---|
+| Interesados reales | No hay cliente real: el docente o monitor actúa como adquirente y alta gerencia |
+| Pagos | No hay pagos reales; el calendario se simula en el contrato |
+| Aceptación formal (4.5) | Los criterios están definidos; el acuerdo firmado se formaliza en el contrato |
+| Riesgos | El registro no cubre riesgos de personal, contractuales ni de aceptación (cláusula 8.3) |
+| Disponibilidad | El riesgo RSG-03 se mitiga con un acuerdo de nivel de servicio del 99 %, mientras que el requisito de calidad exige 99,9 % de disponibilidad. Hay que alinear ambos valores (cláusulas 6.5 y 8.3) |
+| Control formal de cambios | El comité de control es el propio equipo, con el docente para cambios de línea base |
+| Independencia de V&V y auditorías | Las hacen los mismos integrantes, con revisión cruzada, no una unidad independiente |
+| Umbrales de control | Los umbrales de SPI y CPI y las frecuencias son valores de referencia propuestos por el equipo |
+| Habilidades del equipo | Se asumen completas con propósitos académicos |
+| Norma de referencia | La 16326:2009 se apoya en la 12207:2008 y la 15288:2008; el proyecto usa la 12207:2017 (cláusula 2) |
