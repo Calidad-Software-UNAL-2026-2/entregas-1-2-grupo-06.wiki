@@ -3,7 +3,7 @@
 ## 1. Identificación del proceso
 
 - **Nombre del proceso:** Integración y pruebas del sistema.
-- **Relacionado con (de la tabla de selección de 07a):** Calidad y riesgos.
+- **Relacionado con (de la tabla de selección de 07a):** Calidad, riesgos y ruta crítica.
 - **Justificación de la selección:** Se selecciona porque es el punto crítico donde confluyen el backend en Python y el frontend (JavaScript/D3.js). Un fallo o deficiencia en esta etapa materializa los riesgos de latencia e impacta directamente los requisitos de calidad estrictos, específicamente el tiempo de respuesta máximo de 2 segundos (RNF-01), la capacidad para soportar 1000 usuarios (RNF-02) y la entrega oportuna de las alertas de flujo de caja en menos de 5 minutos (RNF-22). Además, sus cinco actividades por incremento (ACT-12, 23, 31, 39 y 42) están en la ruta crítica, por lo que un retraso en ellas mueve la fecha de entrega.
 
 ## 2. Caracterización según ISO/IEC/IEEE 12207:2017
