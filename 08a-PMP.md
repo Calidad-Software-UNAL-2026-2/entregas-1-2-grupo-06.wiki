@@ -320,7 +320,7 @@ Se gestionan cinco tipos de información: técnica (requisitos, diseño y códig
 |---|---|---|---|---|
 | Requisitos (Issues) | Plantillas de requisito funcional y no funcional, BABOK v3 | Andrés Felipe Muñoz | Otro integrante | Inicio de cada incremento |
 | Arquitectura, modelo de datos e interfaces | Documentación de diseño de la wiki | Tomás Ospina | Otro integrante | Inicio de cada incremento |
-| Plan de gestión del proyecto | ISO/IEC/IEEE 16326:2009 | Equipo | Docente o monitor | 14/12/2026 y cada hito |
+| Plan de gestión del proyecto | ISO/IEC/IEEE 16326:2009 | Equipo | Docente o monitor | 13/11/2026 y cada hito |
 | Pruebas y verificación | Resultados en Issues | Alejandro Pérez | Otro integrante | Cierre de cada hito |
 | Documentación de usuario y de operación | Guía de usuario y manual de operación | Equipo | Docente o monitor | Con cada versión |
  
