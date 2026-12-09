@@ -20,7 +20,7 @@ Como el modelo es incremental, las estimaciones no se congelan: al cerrar cada i
 
 > Este ejercicio debe ser liderado por un (1) integrante del equipo,
 > distinto de quien lideró el Paso 5, de modo que — junto con los tres
-> (3) procesos mínimos del Paso 7 — cada uno de los cinco integrantes
+> (3) procesos mínimos del Paso 7 — cada uno de los cuatro integrantes
 > del equipo realice un ejercicio completo e independiente de
 > *tailoring* de ISO/IEC/IEEE 12207 y CMMI.
 
