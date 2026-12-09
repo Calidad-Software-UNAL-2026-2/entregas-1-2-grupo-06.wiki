@@ -16,7 +16,7 @@ Al realizar el PMP tengan en cuenta el criterio "Rigor normativo" de la matriz d
 
 # Plan de Gestión del Proyecto (PMP) — FinAnalyze
  
-> Estructura de ISO/IEC/IEEE 16326:2009 (cláusula 5, Figura 1). Esta primera parte cubre la materia preliminar y las cláusulas 1 a 5. 
+> Estructura de ISO/IEC/IEEE 16326:2009 (cláusula 5, Figura 1).
  
 ## Materia preliminar
  
@@ -26,7 +26,7 @@ Al realizar el PMP tengan en cuenta el criterio "Rigor normativo" de la matriz d
 |---|---|
 | Proyecto | FinAnalyze: herramienta de análisis financiero para PYMES de comercio electrónico |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | PMP-FinAnalyze-v0.1 |
+| Identificador | PMP-FinAnalyze-v1.0 |
 | Fecha de emisión | 14/12/2026 |
 | Organización emisora | Grupo 06, Calidad de Software, Universidad Nacional de Colombia |
  
@@ -34,9 +34,9 @@ Al realizar el PMP tengan en cuenta el criterio "Rigor normativo" de la matriz d
  
 **Historial de cambios**
  
-| Versión | Fecha | Partes modificadas | Descripción |
+| Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 0.1 | 14/12/2026 | Cláusulas 1 a 5 | Primer borrador de la estructura según ISO/IEC/IEEE 16326:2009 |
+| 1.0 | 14/12/2026 | Versión inicial: cláusulas 1 a 9, materia preliminar y final, y brechas declaradas | Entrega 1 |
  
 **Prefacio.** Este plan describe cómo el equipo gestionará el desarrollo de FinAnalyze durante seis meses, en un escenario académico en el que el equipo actúa como una consultora que responde a una licitación. Sigue la estructura de la ISO/IEC/IEEE 16326:2009 y se apoya en los procesos de ISO/IEC/IEEE 12207:2017 y en CMMI. Está dirigido al docente o monitor que evalúa la propuesta y a los integrantes del equipo, que deben poder defender cualquier sección.
  
@@ -97,10 +97,12 @@ El PMP se actualiza al cerrar cada hito (actualización programada) y cuando un 
 | ISO/IEC/IEEE 12207:2017, Systems and software engineering, Software life cycle processes | ISO, IEC e IEEE | Procesos de ciclo de vida y su tailoring |
 | *Una Introducción a CMMI* (Axentia, 2006) | Axentia | Objetivos y prácticas de CMMI |
 | Modelo verbal «Grupo06 – herramienta de análisis financiero FinAnalyze» | Curso Calidad de Software | Enunciado oficial de requisitos |
+| BABOK v3, *A Guide to the Business Analysis Body of Knowledge* | IIBA | Técnicas de especificación de requisitos |
+| ISO/IEC/IEEE 15939, Systems and software engineering, Measurement process | ISO, IEC e IEEE | Base de la medición (cláusula 8.7) |
 | Ley 1581 de 2012 (Colombia) | República de Colombia | Protección de datos personales |
 | Cuota de proveedores de nube en Colombia (wmtips.com, 2026) y «Linux, cada vez más vigente en las empresas colombianas» (Enter.co, Red Hat) | Fuentes públicas | Criterio de referencia para la plataforma del entorno de pruebas |
  
-*Desviación justificada.* La ISO/IEC/IEEE 16326:2009 se apoya en ISO/IEC 12207:2008 e ISO/IEC 15288:2008, mientras el proyecto usa la 12207:2017. La edición 2017 reorganiza los procesos de gestión técnica y añade un proceso de aseguramiento de la calidad (6.3.8) que la edición de 2008 no tiene. El equipo mantiene la estructura de la 16326 y relaciona sus apartados con los procesos de la edición 2017, como se hizo en los pasos 4 a 7. Las demás adaptaciones (tailoring) de las normas están en cada apartado de este plan.
+*Desviación justificada.* La ISO/IEC/IEEE 16326:2009 se apoya en ISO/IEC 12207:2008 e ISO/IEC 15288:2008, mientras el proyecto usa la 12207:2017. La edición 2017 reorganiza los procesos: reúne en el proceso de aseguramiento de la calidad (6.3.8) lo que la edición 2008 repartía en los procesos de apoyo de aseguramiento de la calidad del software (7.2.3), auditoría (7.2.7) y resolución de problemas (7.2.8), y traslada la gestión de documentación (7.2.1) a la gestión de la información (6.3.6). El equipo mantiene la estructura de la 16326 y relaciona sus apartados con los procesos de la edición 2017, como se hizo en los pasos 4 a 7. Las demás adaptaciones (tailoring) de las normas están en cada apartado de este plan.
  
 ## 3. Definiciones
  
@@ -116,6 +118,10 @@ El PMP se actualiza al cerrar cada hito (actualización programada) y cuando un 
 | PMP | Plan de Gestión del Proyecto |
 | RF / RNF | Requisito funcional / requisito no funcional |
 | RSG | Riesgo del proyecto (RSG-01 a RSG-05) |
+| CPI / SPI | Índices de desempeño del costo y del cronograma (valor ganado dividido entre el costo real, o entre el valor planificado) |
+| Línea base | Versión aprobada de un artefacto, que solo se cambia con control de cambios |
+| SLA | Acuerdo de nivel de servicio con un proveedor |
+| Staging | Entorno de pruebas donde se integra el producto antes de desplegarlo |
 | SUS | Escala de usabilidad del sistema (System Usability Scale) |
 | VAF | Factor de ajuste del valor del FPA |
  
@@ -231,10 +237,8 @@ Cada capacitación termina con una prueba práctica sencilla. La meta es que el 
 El costo de personal es el único componente: no hay viajes ni compras de licencias.
  
 **5.2.5 Plan de adquisiciones.** No se prevén adquisiciones. El alcance excluye bienes y servicios de terceros y el desarrollo se apoya en herramientas gratuitas o de código abierto, por lo que no hay contratos de compra, proveedores que seleccionar ni plazos de entrega. Si durante la ejecución aparece una necesidad (por ejemplo, un servicio de alojamiento de pago), se tratará como un cambio de alcance y presupuesto con el procedimiento de la cláusula 6.2.
-
-# Plan de Gestión del Proyecto (PMP) — FinAnalyze (parte 2)
  
-> Continúa la parte 1. Cubre las cláusulas 6 a 9 y el cierre del documento (materia final y brechas declaradas). Los umbrales y las frecuencias marcados como «de referencia» son propuestas del equipo para esta simulación académica.
+ 
  
 ## 6. Evaluación y control del proyecto
  
@@ -287,7 +291,7 @@ La información fluye así: el equipo de desarrollo entrega la versión aprobada
 ## 8. Planes de los procesos de apoyo
  
 ### 8.1 Supervisión del proyecto y entorno de trabajo
-La coordinación del plan la ejerce [CONFIRMAR: quién actúa como coordinador o gerente del proyecto, porque la 16326 supone un rol de «gerente de proyecto»]. En el equipo cada proceso tiene un líder (cláusula 4.6.3). El equipo se reúne una vez por semana para revisar avance, bloqueos y riesgos, y reparte el trabajo de la semana con base en el Project. Las metas se fijan por actividad (fechas y criterios de aceptación) y por incremento. Las diferencias de opinión son bienvenidas y se resuelven con una decisión registrada (cláusula 8.2); si no hay acuerdo en una semana, se escala al docente o monitor. Los integrantes toman decisiones técnicas dentro de su proceso, y las que afectan alcance, hitos o presupuesto se tratan con el equipo y el docente.
+La norma supone un «gerente de proyecto» que da instrucciones, fija metas y resuelve conflictos. En este proyecto ese rol de dirección y aprobación lo ejerce el docente o monitor (Albeiro Espinosa Bedoya o Edinson Andres Ariza Mendoza), de cuya firma depende la aprobación del plan y de cada hito. *Supuesto con propósitos académicos:* su papel en la asignatura y la calificación de la actividad simulan la aprobación del proyecto por parte de la alta gerencia, y por eso se le asigna esta autoridad. La ejecución del día a día no la dirige el docente: la coordinan los líderes de cada proceso y el equipo. En el equipo cada proceso tiene un líder (cláusula 4.6.3). El equipo se reúne una vez por semana para revisar avance, bloqueos y riesgos, y reparte el trabajo de la semana con base en el Project. Las metas se fijan por actividad (fechas y criterios de aceptación) y por incremento. Las diferencias de opinión son bienvenidas y se resuelven con una decisión registrada (cláusula 8.2); si no hay acuerdo en una semana, se escala al docente o monitor. Los integrantes toman decisiones técnicas dentro de su proceso, y las que afectan alcance, hitos o presupuesto se tratan con el equipo y el docente.
  
 ### 8.2 Gestión de decisiones
  
@@ -317,7 +321,7 @@ El seguimiento se hace en la reunión semanal y al cierre de cada hito: se revis
 *Brecha declarada.* La norma sugiere considerar riesgos de relación con el adquirente, contractuales, de personal (disponibilidad y rotación) y de aceptación del producto. El registro actual no cubre esos temas. Al redactar el contrato se revisarán los riesgos contractuales y de aceptación.
  
 ### 8.4 Gestión de la configuración
-Se controlan en GitHub: el código, las páginas de la wiki, los Issues, las hojas de cálculo y este plan. Se aplica un enfoque graduado: se controlan formalmente los artefactos esenciales para el costo, el cronograma, la funcionalidad y la calidad. Cada hito establece una línea base con una etiqueta de versión en el repositorio y una nota en la wiki, que avisa al equipo y al docente. Para cambiar un elemento bajo control se pide mediante un Issue y se integra con una solicitud de cambio (*pull request*) revisada por un integrante distinto del autor. El control formal de cambios está a cargo del equipo, que actúa como comité de control, con el docente para los cambios de línea base que afectan el alcance, los hitos o el presupuesto. El estado de cada elemento se lleva en el Project y en el historial de GitHub. Esto da sustento a los requisitos, porque cada cambio de requisito deja registro de quién, cuándo y por qué.
+Se controlan en GitHub: el código, las páginas de la wiki, los Issues, las hojas de cálculo y este plan. Se aplica un enfoque graduado: se controlan formalmente los artefactos esenciales para el costo, el cronograma, la funcionalidad y la calidad. Cada hito establece una línea base con una etiqueta de versión en el repositorio y una nota en la wiki, que avisa al equipo y al docente. Para cambiar un elemento bajo control se pide mediante un Issue y se integra con una solicitud de cambio (*pull request*) revisada por un integrante distinto del autor. El control formal de cambios está a cargo del equipo, que actúa como comité de control, con el docente para los cambios de línea base que afectan el alcance, los hitos o el presupuesto. El estado de cada elemento se lleva en el Project y en el historial de GitHub. Así, cada cambio, incluidos los de requisitos, deja registro de quién lo hizo, cuándo y por qué.
  
 ### 8.5 Gestión de la información
 Se gestionan cinco tipos de información: técnica (requisitos, diseño y código), del proyecto (plan, cronograma, presupuesto y riesgos), organizacional, del acuerdo (contrato) y del usuario (datos financieros de la empresa). La información del proyecto se representa en la wiki, los Issues, el Project y hojas de cálculo; el código, en el repositorio. Cada tipo tiene un responsable (el líder del proceso correspondiente) y se registra, almacena y comparte en GitHub; al cierre se archiva (cláusula 6.7).
@@ -398,7 +402,8 @@ La norma indica que los planes adicionales suelen documentarse en el plan de des
  
 | Tema | Brecha o limitación |
 |---|---|
-| Interesados reales | No hay cliente real: el docente o monitor actúa como adquirente y alta gerencia |
+| Interesados reales | No hay cliente real: el docente o monitor actúa como adquirente, alta gerencia y autoridad de aprobación |
+| Coordinación del proyecto | El rol de gerente de proyecto lo ejerce el docente o monitor como supuesto académico; el equipo no tiene un gerente propio (cláusula 8.1) |
 | Pagos | No hay pagos reales; el calendario se simula en el contrato |
 | Aceptación formal (4.5) | Los criterios están definidos; el acuerdo firmado se formaliza en el contrato |
 | Riesgos | El registro no cubre riesgos de personal, contractuales ni de aceptación (cláusula 8.3) |
