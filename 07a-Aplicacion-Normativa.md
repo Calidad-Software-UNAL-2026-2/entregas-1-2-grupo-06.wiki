@@ -23,7 +23,7 @@ Despliegue y transición | RNF-03, RNF-08, RNF-09, RNF-10, RNF-11, RNF-12, RNF-1
 
 |Proceso del ciclo de vida | ¿Está involucrado en la gestión de riesgos? (Cuál/Cuáles Riesgos) | Cómo se involucra
 -- | -- | --
-Gestión de riesgos | RSG-01, RSG-02, RSG-03, RSG-04, RSG-05 | Identifica, analiza, prioriza y realiza seguimiento a los riesgos del proyecto Coordina la aplicación de las estrategias de respuesta y verifica la efectividad de los planes de mitigación, transferencia y prevención
+Gestión de riesgos | RSG-01, RSG-02, RSG-03, RSG-04, RSG-05 | Identifica, analiza, prioriza y realiza seguimiento a los riesgos del proyecto. Coordina la aplicación de las estrategias de respuesta y verifica la efectividad de los planes de mitigación, transferencia y prevención
 Gestión y dirección del proyecto | RSG-02, RSG-03, RSG-05 | Supervisa los riesgos que pueden afectar los objetivos del proyecto, facilita la toma de decisiones y asigna los recursos necesarios para responder a desviaciones importantes
 Planificación, seguimiento y gestión de la configuración | RSG-02, RSG-05 | Realiza seguimiento al cronograma y al esfuerzo estimado, identifica desviaciones y permite ajustar la planificación ante dificultades en el desarrollo del algoritmo predictivo o de la vista web
 Diseño de arquitectura y componentes | RSG-01, RSG-02, RSG-03, RSG-04 | Define soluciones arquitectónicas para reducir la latencia de sincronización, mejorar la confiabilidad del algoritmo, soportar la continuidad del servicio y validar la estructura de los datos recibidos
