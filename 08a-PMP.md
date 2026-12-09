@@ -298,7 +298,7 @@ El riesgo se gestiona de forma continua con la ISO/IEC/IEEE 12207:2017 (6.3.4) y
 |---|---|---|---|---|---|
 | RSG-01 Latencia alta en la sincronización de datos con el ERP | Media / Alto | Mitigar | Juan Mateo Mayorga | Cola de tareas (Celery y Redis) y caché | Si la latencia supera 5 minutos, se reduce la frecuencia de sincronización y se habilita la importación manual de archivos |
 | RSG-02 Desviación en el algoritmo predictivo del flujo de caja | Media / Alto | Mitigar | Juan Mateo Mayorga | Intervalos de confianza y reentrenamiento | Si la precisión no mejora en 30 %, se muestra la proyección con su nivel de confianza y se reentrena con más historial |
-| RSG-03 Indisponibilidad de los servicios en la nube | Baja / Alto | Transferir | Alejandro Pérez | Acuerdo de nivel de servicio (99 %) y verificaciones de salud | Si hay caída, se redespliega en otra región o plataforma desde la versión etiquetada |
+| RSG-03 Indisponibilidad de los servicios en la nube | Baja / Alto | Transferir | Alejandro Pérez | Acuerdo de nivel de servicio con disponibilidad contratada de al menos 99,9 % mensual y verificaciones de salud | Si hay caída, se redespliega en otra región o plataforma desde la versión etiquetada |
 | RSG-04 Incompatibilidad con las estructuras de datos del cliente | Alta / Medio | Evitar | Andrés Felipe Muñoz | Capa de saneamiento y validación con Pydantic | Se marcan los registros que no se pueden normalizar para que el cliente los corrija en origen |
 | RSG-05 Subestimación del esfuerzo del frontend | Media / Medio | Mitigar | Tomás Ospina | Interfaces precompiladas y prototipado rápido | Se reduce el alcance de personalización de la vista y se usa la reserva de contingencia |
  
