@@ -5,8 +5,9 @@ para navegar entre secciones.
 
 ## Equipo y liderazgo de los ejercicios de *tailoring*
 
-Cada uno de los cinco (Cuatro en el caso puntual de este proyecto) integrantes debe liderar y poder defender **un**
-ejercicio completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los
+Cada integrante debe liderar y poder defender al menos un ejercicio de 
+*tailoring* (ISO/IEC/IEEE 12207 y CMMI)
+Al ser cuatro integrantes, Tomás Ospina lidera dos. Los
 ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
 Registren aquí el reparto antes de empezar.
 
@@ -36,9 +37,9 @@ Registren aquí el reparto antes de empezar.
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ |
 | 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ |
 | 7 | Caracterización de proceso 1 | Páginas [[07c-Proceso-Integración-y-pruebas-del-sistema]] | ✅ |
-| 7 | Caracterización de proceso 2 | Páginas [[07d-Proceso-Analisis-y-definicion-de-requisitos]] | ⬜ |
-| 7 | Caracterización de proceso 3 | Páginas [[07e-Proceso-Diseño-de-arquitectura-y-componentes]] | ⬜ |
-| 8 | PMP | [[08a-PMP]] | ⬜ |
+| 7 | Caracterización de proceso 2 | Páginas [[07d-Proceso-Analisis-y-definicion-de-requisitos]] | ✅ |
+| 7 | Caracterización de proceso 3 | Páginas [[07e-Proceso-Diseño-de-arquitectura-y-componentes]] | ✅ |
+| 8 | PMP | [[08a-PMP]] | ✅ |
 | 8 | Contrato | [[08b-Contrato]] | ⬜ |
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier
