@@ -26,7 +26,7 @@ Al realizar el PMP tengan en cuenta el criterio "Rigor normativo" de la matriz d
 |---|---|
 | Proyecto | FinAnalyze: herramienta de análisis financiero para PYMES de comercio electrónico |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | PMP-FinAnalyze-v0.1 (borrador) |
+| Identificador | PMP-FinAnalyze-v0.1 |
 | Fecha de emisión | 14/12/2026 |
 | Organización emisora | Grupo 06, Calidad de Software, Universidad Nacional de Colombia |
  
