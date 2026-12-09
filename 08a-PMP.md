@@ -393,7 +393,7 @@ La norma indica que los planes adicionales suelen documentarse en el plan de des
 | Pagos | No hay pagos reales; el calendario se simula en el contrato |
 | Aceptación formal (4.5) | Los criterios están definidos; el acuerdo firmado se formaliza en el contrato |
 | Riesgos | El registro no cubre riesgos de personal, contractuales ni de aceptación (cláusula 8.3) |
-| Disponibilidad | El riesgo RSG-03 se mitiga con un acuerdo de nivel de servicio del 99 %, mientras que el requisito de calidad exige 99,9 % de disponibilidad. Hay que alinear ambos valores (cláusulas 6.5 y 8.3) |
+| Disponibilidad | El acuerdo de nivel de servicio exigido al proveedor (≥ 99,9 %) coincide con el requisito RNF-03. Esa cifra cubre la plataforma, no al sistema completo: la disponibilidad real depende también de los servicios propios, por lo que se verifica en las pruebas del HIT-4 (cláusula 6.5 |
 | Control formal de cambios | El comité de control es el propio equipo, con el docente para cambios de línea base |
 | Independencia de V&V y auditorías | Las hacen los mismos integrantes, con revisión cruzada, no una unidad independiente |
 | Umbrales de control | Los umbrales de SPI y CPI y las frecuencias son valores de referencia propuestos por el equipo |
