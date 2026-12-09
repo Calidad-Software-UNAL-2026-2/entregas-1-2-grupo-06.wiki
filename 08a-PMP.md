@@ -22,7 +22,7 @@
  
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | 14/12/2026 | Versión inicial: cláusulas 1 a 9, materia preliminar y final, y brechas declaradas | Entrega 1 |
+| 1.0 | 13/11/2026 | Versión inicial: cláusulas 1 a 9, materia preliminar y final, y brechas declaradas | Entrega 1 |
  
 **Prefacio.** Este plan describe cómo el equipo gestionará el desarrollo de FinAnalyze durante seis meses, en un escenario académico en el que el equipo actúa como una consultora que responde a una licitación. Sigue la estructura de la ISO/IEC/IEEE 16326:2009 y se apoya en los procesos de ISO/IEC/IEEE 12207:2017 y en CMMI. Está dirigido al docente o monitor que evalúa la propuesta y a los integrantes del equipo, que deben poder defender cualquier sección.
  
