@@ -1,5 +1,13 @@
 # Paso 6.4 — Presupuesto y Curva S
 
+## Costo base
+
+| Concepto | Valor | Observaciones |
+|---|---|---|
+| Esfuerzo estimado (PERT) | 3.313,75 horas-persona | Estimación consolidada de [[06a-Intro-Estimacion]] |
+| Tarifa de referencia | $45.000 por hora-persona | Supuesto del equipo, igual para los cuatro integrantes. Es un valor de referencia para la simulación académica |
+| **Costo base** | **$149.118.750** | 3.313,75 h × $45.000 |
+
 ## Reservas
 
 | Concepto | Valor | Justificación |
