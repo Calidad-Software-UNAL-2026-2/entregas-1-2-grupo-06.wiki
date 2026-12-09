@@ -5,7 +5,7 @@ para navegar entre secciones.
 
 ## Equipo y liderazgo de los ejercicios de *tailoring*
 
-Cada uno de los cinco integrantes debe liderar y poder defender **un**
+Cada uno de los cinco (Cuatro en el caso puntual de este proyecto) integrantes debe liderar y poder defender **un**
 ejercicio completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los
 ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
 Registren aquí el reparto antes de empezar.
