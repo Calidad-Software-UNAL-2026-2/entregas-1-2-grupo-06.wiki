@@ -4,7 +4,7 @@
  
 # Contrato de desarrollo de software — FinAnalyze
  
-> Modelo didáctico de un contrato de desarrollo de software, elaborado con la estructura vista en clase (identificación, qué se entrega, tiempo y dinero, propiedad, calidad y conflictos). Es un ejercicio de simulación con propósitos académicos: un contrato real debe revisarse con un abogado, porque las reglas cambian según el país (En el caso de Colombia la intervención de un abogado no es obligatorio, pero empresas como a la que simuladamente le estamos trabajando tienen su propio abogado para hacer las revisiones pertinentes). Se apoya en los procesos de adquisición (cliente) y suministro (proveedor) de ISO/IEC/IEEE 12207:2017 (cláusulas 6.1.1 y 6.1.2) y en el PMP del proyecto (08a), que es su Anexo 4.
+> Modelo didáctico de un contrato de desarrollo de software, elaborado con la estructura vista en clase (identificación, qué se entrega, tiempo y dinero, propiedad, calidad y conflictos). Es un ejercicio de simulación con propósitos académicos: un contrato real debe revisarse con un abogado, porque las reglas cambian según el país (en Colombia la intervención de un abogado no es obligatoria, pero las empresas como la que simulamos suelen contar con uno que revisa sus contratos). Se apoya en los procesos de adquisición (cliente) y suministro (proveedor) de ISO/IEC/IEEE 12207:2017 (cláusulas 6.1.1 y 6.1.2) y en el PMP del proyecto (08a), que es su Anexo 4.
  
 ---
  
