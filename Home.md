@@ -40,7 +40,7 @@ Registren aquí el reparto antes de empezar.
 | 7 | Caracterización de proceso 2 | Páginas [[07d-Proceso-Analisis-y-definicion-de-requisitos]] | ✅ |
 | 7 | Caracterización de proceso 3 | Páginas [[07e-Proceso-Diseño-de-arquitectura-y-componentes]] | ✅ |
 | 8 | PMP | [[08a-PMP]] | ✅ |
-| 8 | Contrato | [[08b-Contrato]] | ⬜ |
+| 8 | Contrato | [[08b-Contrato]] | ✅ |
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier
 > integrante debe poder explicar cualquier sección en la sustentación.
