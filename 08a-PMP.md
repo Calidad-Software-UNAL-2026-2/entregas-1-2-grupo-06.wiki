@@ -70,7 +70,7 @@ Cada versión incluye también los requisitos no funcionales asignados a sus mó
  
 **1.1.4 Resumen de cronograma y presupuesto.** El trabajo se organiza en una fase de inicio y cuatro incrementos, cada uno con su hito. El presupuesto resume así: costo base de $149.118.750 (3.313,75 horas a una tarifa de referencia de $45.000 por hora-persona), reserva de contingencia de $14.911.875 (10 %), línea base de costo de $164.030.625, reserva de gestión de $8.201.531 (5 %) y presupuesto total de $172.232.156. 
  
-*Adaptación al contexto académico.* La norma pide detallar pagos y su calendario. En este proyecto no habrá pagos reales: es una simulación con fines académicos. El presupuesto se trata como el precio ofertado en la licitación y el calendario de pagos, ligado a los hitos de entrega, se formaliza como simulación en el contrato.
+*Adaptación al contexto académico.* La norma pide detallar pagos y su calendario. En este proyecto no habrá pagos reales: es una simulación con fines académicos. El presupuesto se trata como el precio ofertado en la licitación y el calendario de pagos, ligado a los hitos de entrega, se formaliza como simulación en el contrato, el precio contractual es la línea base de costo, y la reserva de gestión queda fuera del precio.
  
 ### 1.2 Evolución del plan
 El PMP se actualiza al cerrar cada hito (actualización programada) y cuando un cambio de alcance, un riesgo materializado o una desviación relevante lo exija (no programada). Cada versión queda registrada en el historial de cambios con fecha y descripción, y se difunde avisando al equipo y al docente de la nueva versión. El plan vive en la wiki del repositorio, que conserva el historial de ediciones y permite reconstruir qué cambió, quién y cuándo. La versión aprobada es la línea base del plan y los cambios posteriores siguen el procedimiento de control de cambios de la cláusula 8.4.
@@ -390,9 +390,9 @@ La norma indica que los planes adicionales suelen documentarse en el plan de des
 |---|---|
 | Interesados reales | No hay cliente real: el docente o monitor actúa como adquirente, alta gerencia y autoridad de aprobación |
 | Coordinación del proyecto | El rol de gerente de proyecto lo ejerce el docente o monitor como supuesto académico; el equipo no tiene un gerente propio (cláusula 8.1) |
-| Pagos | No hay pagos reales; el calendario se simula en el contrato |
-| Aceptación formal (4.5) | Los criterios están definidos; el acuerdo firmado se formaliza en el contrato |
-| Riesgos | El registro no cubre riesgos de personal, contractuales ni de aceptación (cláusula 8.3) |
+| Pagos | El calendario de pagos, por hito y simulado, está en el contrato (cláusula 3.4) |
+| Aceptación formal (4.5) | Los criterios de aceptación se formalizan en el contrato (cláusula 6) |
+| Riesgos | El registro no cubre riesgos de personal ni de relación con el adquirente; los contractuales y de aceptación se tratan en el contrato (cláusulas 6.4 y 7) |
 | Disponibilidad | El acuerdo de nivel de servicio exigido al proveedor (≥ 99,9 %) coincide con el requisito RNF-03. Esa cifra cubre la plataforma, no al sistema completo: la disponibilidad real depende también de los servicios propios, por lo que se verifica en las pruebas del HIT-4 (cláusula 6.5 |
 | Control formal de cambios | El comité de control es el propio equipo, con el docente para cambios de línea base |
 | Independencia de V&V y auditorías | Las hacen los mismos integrantes, con revisión cruzada, no una unidad independiente |
