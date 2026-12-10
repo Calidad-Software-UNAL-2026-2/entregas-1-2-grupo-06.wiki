@@ -1,6 +1,4 @@
 # Paso 8.3 — Contrato
-
-# Paso 8.3 — Contrato
  
 # Contrato de desarrollo de software — FinAnalyze
  
