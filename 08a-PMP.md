@@ -88,6 +88,11 @@ El PMP se actualiza al cerrar cada hito (actualización programada) y cuando un 
 | ISO/IEC/IEEE 15939, Systems and software engineering, Measurement process | ISO, IEC e IEEE | Base de la medición (cláusula 8.7) |
 | Ley 1581 de 2012 (Colombia) | República de Colombia | Protección de datos personales |
 | Cuota de proveedores de nube en Colombia (wmtips.com, 2026) y «Linux, cada vez más vigente en las empresas colombianas» (Enter.co, Red Hat) | Fuentes públicas | Criterio de referencia para la plataforma del entorno de pruebas |
+| ISO/IEC 25010:2011, Systems and software engineering, SQuaRE, System and software quality models | ISO e IEC | Modelo de calidad del producto y de la calidad en uso (cláusula 6.5) |
+| ISO/IEC 25023:2016, SQuaRE, Measurement of system and software product quality | ISO e IEC | Medidas de calidad del producto (cláusula 6.5) |
+| ISO/IEC 25022:2016, SQuaRE, Measurement of quality in use | ISO e IEC | Medidas de calidad en uso (cláusula 6.5) |
+| Basili, V., Caldiera, G. y Rombach, H. D. (1994), *The Goal Question Metric Approach* | Referencia académica | Definición de objetivos, preguntas y medidas de producto y de proceso |
+| Jones, C. (2011), *Software Defect Removal Efficiency* | Referencia pública | Referente externo de la meta y del umbral de eficacia de detección de defectos (cláusula 8.7) |
  
 *Desviación justificada.* La ISO/IEC/IEEE 16326:2009 se apoya en ISO/IEC 12207:2008 e ISO/IEC 15288:2008, mientras el proyecto usa la 12207:2017. La edición 2017 reorganiza los procesos: reúne en el proceso de aseguramiento de la calidad (6.3.8) lo que la edición 2008 repartía en los procesos de apoyo de aseguramiento de la calidad del software (7.2.3), auditoría (7.2.7) y resolución de problemas (7.2.8), y traslada la gestión de documentación (7.2.1) a la gestión de la información (6.3.6). El equipo mantiene la estructura de la 16326 y relaciona sus apartados con los procesos de la edición 2017, como se hizo en los pasos 4 a 7. Las demás adaptaciones (tailoring) de las normas están en cada apartado de este plan.
  
