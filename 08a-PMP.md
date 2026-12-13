@@ -380,7 +380,8 @@ Cada medida se valida con otro integrante antes de informarse y se usa para deci
 | Revisión de avance interna | Semanal | Equipo |
 | Revisión por pares | Antes de cada línea base y de cada solicitud de cambio | Autor y otro integrante |
 | Revisión de hito | Al cierre de HIT-0 a HIT-4 | Equipo y docente o monitor |
-| Auditoría interna de calidad | Antes de cada hito de versión, con lista de control | Un integrante que no lideró el proceso auditado |
+| Auditoría interna de calidad | Antes de cada hito de versión, con lista de control que exige la evidencia de las pruebas con datos adversos y de carga (cláusula 8.9) | Un integrante que no lideró el proceso auditado |
+| Revisión del cálculo de indicadores | Al cierre de cada hito, antes de informar los valores de la cláusula 8.7 | Un integrante distinto del líder del proceso |
  
 Ningún organismo externo aprueba o regula un producto del proyecto.
  
