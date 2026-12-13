@@ -62,9 +62,9 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 | 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ✅ |
 | 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ✅ |
 | 3 | KPI de cada proceso crítico | Molde: [[E2-03a-Molde-KPI-Proceso]] | ✅ |
-| 3 | KPI para el proceso de integración y pruebas del sistema | [[E2-03b-KPI-Proceso-Integración-y-pruebas-del-sistema]]
-| 3 | KPI para el proceso de análisis y definición de requisitos | [[E2-03c-KPI-Proceso-Análisis-y-definición-de-requisitos]]
-| 3 | KPI para el proceso de diseño de arquitectura y componentes | [[E2-03d-KPI-Proceso-Diseño-de-arquitectura-y-componentes]]
+| 3 | KPI para el proceso de integración y pruebas del sistema | [[E2-03b-KPI-Proceso-Integración-y-pruebas-del-sistema]] | ✅ |
+| 3 | KPI para el proceso de análisis y definición de requisitos | [[E2-03c-KPI-Proceso-Análisis-y-definición-de-requisitos]] | ✅ |
+| 3 | KPI para el proceso de diseño de arquitectura y componentes | [[E2-03d-KPI-Proceso-Diseño-de-arquitectura-y-componentes]] | ✅ |
 | 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ✅ |
 | 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ✅ |
 | 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ✅ |
