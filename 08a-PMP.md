@@ -425,3 +425,5 @@ La norma indica que los planes adicionales suelen documentarse en el plan de des
 | Umbrales de control | Los umbrales de SPI y CPI y las frecuencias son valores de referencia propuestos por el equipo |
 | Habilidades del equipo | Se asumen completas con propósitos académicos |
 | Norma de referencia | La 16326:2009 se apoya en la 12207:2008 y la 15288:2008; el proyecto usa la 12207:2017 (cláusula 2) |
+| Valores de calidad y mejora | Los valores de los indicadores y del ciclo de mejora de la Entrega 2 son simulados, porque el sistema aún no está construido. Las metas y umbrales de estabilidad de la línea base y de retrabajo de diseño son referencias propuestas por el equipo |
+| Medidas por necesidad implícita | Cinco de las 16 medidas de calidad del producto (MED-02, 07, 08, 13 y 16, con etiqueta origen:implicita) nacen de necesidades que el levantamiento no registró; no modifican la línea base de requisitos |
