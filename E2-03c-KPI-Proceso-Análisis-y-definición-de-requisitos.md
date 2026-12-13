@@ -33,5 +33,5 @@
 ## 5. Convenciones de registro
  
 - Los valores se calculan al cierre de cada hito y se informan en la revisión de hito (PMP, cláusulas 8.7 y 8.8). Otro integrante distinto de Andrés Felipe Muñoz revisa el cálculo.
-- La etiqueta `cambio` se agrega a los Issues de solicitud de cambio de requisitos (PMP, cláusula 6.1) cuando el equipo los crea.
+- La etiqueta `cambio` se agregaría a los Issues de solicitud de cambio de requisitos (PMP, cláusula 6.1) durante el desarrollo. Es una convención simulada con propósitos académicos, porque el producto no se desarrollará.
 - Como el sistema aún no está construido, en esta entrega no se calculan valores reales: el valor que dispara el ciclo PDCA es simulado (Paso 4).
