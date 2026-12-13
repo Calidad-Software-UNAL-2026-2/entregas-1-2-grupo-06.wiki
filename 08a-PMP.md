@@ -387,6 +387,8 @@ Ningún organismo externo aprueba o regula un producto del proyecto.
  
 ### 8.9 Verificación y validación
 La verificación comprueba que el producto cumple los requisitos y la validación que sirve para su uso. El alcance abarca el sistema completo por incrementos: pruebas del backend, integración y pruebas del sistema y revisión de los umbrales de calidad (proceso de integración y pruebas del sistema). Las técnicas de verificación son la trazabilidad, las revisiones por pares y de hito, y el prototipado; las de validación, la prueba, la demostración, el análisis y la inspección, incluyendo flujos de usuario simulados. Se usan pruebas automatizadas con los marcos de prueba de Python y JavaScript. En cuanto a la independencia, quien desarrolla un componente no es quien lo verifica: los integrantes se revisan entre sí, y el docente o monitor valida cada versión al cierre de su hito.
+
+Las pruebas de integración incluyen un conjunto de datos adversos (campos nulos, formatos de fecha y de moneda mezclados y lotes de 10.000 transacciones) y una prueba de carga de 1000 usuarios con respuesta de 2 segundos o menos (RNF-01 y RNF-02); su resultado es condición para generar la versión candidata de cada incremento.
  
 ## 9. Planes adicionales
 La norma indica que los planes adicionales suelen documentarse en el plan de desarrollo de software (SDP) y en el plan de ingeniería de sistemas (SEMP). En este proyecto el SDP corresponde a la definición del ciclo de vida y a las páginas de caracterización de los procesos de requisitos, diseño e integración y pruebas. No hay SEMP, porque el producto es solo software, sin hardware que desarrollar.
