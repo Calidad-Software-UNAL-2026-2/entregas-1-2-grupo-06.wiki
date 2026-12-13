@@ -34,5 +34,5 @@
  
 - Los valores se calculan al cierre de cada hito y se informan en la revisión de hito (PMP, cláusulas 8.7 y 8.8). Otro integrante distinto de Tomás Ospina revisa el cálculo.
 - El registro de decisiones y la tabla de componentes y de trazabilidad se crean en la wiki de diseño de cada incremento, tal como lo describe 07e.
-- Los Issues `bug` incluyen el campo «Origen del defecto» (requisitos, diseño o implementación). Es la convención de 07c, simulada con propósitos académicos.
+- Los Issues `bug` incluiría el campo «Origen del defecto» (requisitos, diseño o implementación). Es la convención de 07c, simulada con propósitos académicos.
 - Como el sistema aún no está construido, en esta entrega no se calculan valores reales: el valor que dispara el ciclo PDCA es simulado (Paso 4).
