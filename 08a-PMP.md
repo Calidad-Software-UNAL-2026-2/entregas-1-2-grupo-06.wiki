@@ -361,7 +361,11 @@ Las medidas de calidad del producto y de calidad en uso (cláusula 6.5) y los in
 | Avance del cronograma | SPI y actividades completadas | Project y curva S | Semanal |
 | Desempeño del costo | CPI y horas reales | Registro de horas | Semanal |
 | Calidad de requisitos | Porcentaje de requisitos aceptados | Issues | Por hito |
-| Calidad del producto | Defectos abiertos y cerrados | Issues | Por hito |
+| Calidad del producto | Las 16 medidas de la ISO/IEC 25023 ([MED-01] a [MED-16]) y los defectos abiertos y cerrados | Issues y pruebas del incremento | Por hito |
+| Calidad en uso | Las cinco medidas de la ISO/IEC 25022 (tareas completadas, tiempo de tarea, satisfacción SUS, confianza en las alertas y errores con consecuencias económicas) | Pruebas con usuarios y cuestionarios | Al cierre de cada versión |
+| Proceso de integración y pruebas | Desviación de cronograma (meta ≤ 0 días hábiles; alerta > 1), cobertura de verificación (meta 100 %; alerta < 90 %) y eficacia de detección de defectos (meta ≥ 90 %; alerta < 85 %) | Issues de actividades, de requisitos y de defectos | Por hito |
+| Proceso de análisis y definición de requisitos | Completitud verificable (meta 100 %; alerta < 90 %), requisitos validados antes del diseño (meta 100 %; alerta < 90 %) y estabilidad de la línea base (meta ≤ 5 %; alerta > 10 %) | Issues de requisitos y de cambio | Por hito |
+| Proceso de diseño de arquitectura y componentes | Cobertura de RNF en decisiones de diseño (meta 100 %; alerta < 90 %), decisiones críticas evaluadas (meta 100 %; alerta < 100 %) y retrabajo de diseño (meta ≤ 10 %; alerta > 20 %) | Registro de decisiones y Issues de defecto | Por hito |
 | Cumplimiento de umbrales | Tiempo de respuesta, disponibilidad, SUS, precisión, tiempo de análisis, latencia de alertas y porcentaje de importación automática | Pruebas y mediciones del incremento | Por hito |
 | Estado de riesgos | Probabilidad, impacto y estado | Issues RSG | Por hito |
  
