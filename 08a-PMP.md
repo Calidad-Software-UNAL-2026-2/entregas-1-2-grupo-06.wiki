@@ -352,6 +352,7 @@ Si un asunto no se resuelve en una semana, se escala al docente o monitor. La pu
  
 ### 8.6 Aseguramiento de la calidad
 El aseguramiento garantiza que el proceso y el producto cumplan lo comprometido en los requisitos, este plan y las normas aplicadas. Se hace con análisis, inspecciones, revisiones por pares y verificaciones de la lista de control antes de cada hito. Se relaciona con los demás procesos así: la verificación y validación comprueban el producto (cláusula 8.9), las revisiones y auditorías evalúan los entregables (cláusula 8.8) y la gestión de configuración controla las líneas base (cláusula 8.4). Un incumplimiento se registra como un Issue y se sigue hasta cerrarlo.
+Las medidas de calidad del producto y de calidad en uso (cláusula 6.5) y los indicadores de proceso (cláusula 8.7) son las referencias objetivas de esas comprobaciones.
  
 ### 8.7 Medición
  
