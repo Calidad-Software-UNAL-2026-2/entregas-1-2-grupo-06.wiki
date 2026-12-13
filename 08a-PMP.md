@@ -368,6 +368,8 @@ Las medidas de calidad del producto y de calidad en uso (cláusula 6.5) y los in
 | Proceso de diseño de arquitectura y componentes | Cobertura de RNF en decisiones de diseño (meta 100 %; alerta < 90 %), decisiones críticas evaluadas (meta 100 %; alerta < 100 %) y retrabajo de diseño (meta ≤ 10 %; alerta > 20 %) | Registro de decisiones y Issues de defecto | Por hito |
 | Cumplimiento de umbrales | Tiempo de respuesta, disponibilidad, SUS, precisión, tiempo de análisis, latencia de alertas y porcentaje de importación automática | Pruebas y mediciones del incremento | Por hito |
 | Estado de riesgos | Probabilidad, impacto y estado | Issues RSG | Por hito |
+
+Un indicador que cruza su umbral de alerta dispara un ciclo de mejora (cláusula 4.2). Las metas y los umbrales de estabilidad de la línea base y de retrabajo de diseño son referencias propuestas por el equipo; los de eficacia de detección se apoyan en Jones (2011). Los valores de la Entrega 2 son simulados porque el sistema aún no está construido.
  
 Cada medida se valida con otro integrante antes de informarse y se usa para decidir (cláusula 8.2). Los datos siguen la información de medición de la ISO/IEC 15939.
  
