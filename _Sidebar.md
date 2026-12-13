@@ -34,9 +34,9 @@
 - Paso 2: [[E2-02a-Calidad-En-Uso]]
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
-  - [[E2-03b-KPI-Proceso Integración y pruebas del sistema]]
-  - [[E2-03c-KPI-Proceso Análisis y definición de requisitos]]
-  - [[E2-03d-KPI-Proceso Diseño de arquitectura y componentes]]
+  - [[E2-03b-KPI-Proceso-Integración-y-pruebas-del-sistema]]
+  - [[E2-03c-KPI-Proceso-Análisis-y-definición-de-requisitos]]
+  - [[E2-03d-KPI-Proceso-Diseño-de-arquitectura-y-componentes]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
 - Paso 6: [[08a-PMP]] (actualizar sobre la misma página)
