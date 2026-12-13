@@ -12,8 +12,8 @@
 |---|---|
 | Proyecto | FinAnalyze: herramienta de análisis financiero para PYMES de comercio electrónico |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | PMP-FinAnalyze-v1.0 |
-| Fecha de emisión | 13/11/2026 |
+| Identificador | PMP-FinAnalyze-v2.0 |
+| Fecha de emisión | 13/12/2026 |
 | Organización emisora | Grupo 06, Calidad de Software, Universidad Nacional de Colombia |
  
 **Página de firmas.** Revisan y aprueban el PMP los cuatro integrantes del equipo (Alejandro Pérez, Andrés Felipe Muñoz, Juan Mateo Mayorga y Tomás Ospina) y el docente o monitor, quien en el escenario de la licitación cumple el rol de la alta gerencia y del comité de selección. Firma por el equipo docente el profesor Albeiro Espinosa Bedoya o, en su ausencia, el monitor Edinson Andres Ariza Mendoza.
