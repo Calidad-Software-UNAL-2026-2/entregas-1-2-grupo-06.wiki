@@ -33,5 +33,5 @@
 ## 5. Convenciones de registro
  
 - Los valores de los KPI se calculan al cierre de cada hito y se informan en la revisión de hito (PMP, cláusulas 8.7 y 8.8). Otro integrante distinto de Alejandro Pérez revisa el cálculo.
-- La etiqueta `bug` y el campo «Detectado en» (integración y pruebas / revisión de hito / posterior al despliegue) se agregarían al Issue de defecto cuando el equipo lo crea. Es la convención de 07c, simulada con propósitos académicos.
+- La etiqueta `bug` y el campo «Detectado en» (integración y pruebas / revisión de hito / posterior al despliegue) se agregarían al Issue de defecto cuando el equipo lo cree. Es la convención de 07c, simulada con propósitos académicos.
 - Como el sistema aún no está construido, en esta entrega no se calculan valores reales: el valor que dispara el ciclo PDCA es simulado (Paso 4).
