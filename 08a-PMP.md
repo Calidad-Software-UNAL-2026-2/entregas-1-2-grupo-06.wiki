@@ -211,6 +211,8 @@ Los responsables de cada riesgo (RSG-01 a RSG-05) se indican en la cláusula 8.3
 | Usuario final y contador | Uso del panel de indicadores, filtros favoritos, reportes y recomendaciones, y exportación a PDF y Excel | Guía de usuario y video corto |
  
 Cada capacitación termina con una prueba práctica sencilla. La meta es que el usuario complete sus tareas principales sin ayuda, coherente con la puntuación de usabilidad (SUS) de al menos 80. Los materiales forman parte de la documentación técnica y de uso entregable.
+
+La capacitación no sustituye al RNF-05: las tareas básicas que este requisito define deben poder realizarse sin ella, y la capacitación cubre las funciones avanzadas de cada perfil.
  
 ### 5.2 Planes de trabajo del proyecto
  
