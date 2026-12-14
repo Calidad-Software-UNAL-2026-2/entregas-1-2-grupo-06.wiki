@@ -94,7 +94,7 @@ Al finalizar la ejecución piloto en el cierre del hito del **Incremento V2 (`AC
 | **70,0 %** (`D_eq = 7`, `D_esc = 3`) | **≥ 90,0 %** (Umbral alerta: `< 85 %`) | **91,7 %** (`D_eq = 11`, `D_esc = 1`) |
  
 * **Comparación con la línea base y con la meta:** El indicador incrementó en **+21,7 puntos porcentuales** respecto a la línea base (pasando de 70,0 % a 91,7 %), alejándose 6,7 puntos por encima del umbral de alerta (85 %) y superando en 1,7 puntos la meta exigida por el proyecto (≥ 90 %). Además, los defectos críticos vinculados a la ingesta de datos y latencia se redujeron a cero en la revisión de hito.
-* **¿Se confirma la hipótesis?** **Sí, se confirma plenamente.** La combinación de datos de prueba adversos estandarizados, automatización en GitHub Actions y una compuerta de verificación obligatoria eliminó la fuga de defectos críticos de integración y elevó la eficacia de detección por encima del 90 %.
+* **¿Se confirma la hipótesis?** **Sí, frente a la meta del proyecto.** (91,7 % ≥ 90 %). La combinación de datos de prueba adversos estandarizados, automatización en GitHub Actions y una compuerta de verificación obligatoria eliminó la fuga de defectos críticos de integración y elevó la eficacia de detección por encima del 90 %. La expectativa adicional de 92 % no se alcanzó, por 0,3 puntos porcentuales; el DDE se seguirá midiendo en `ACT-31`, `ACT-39` y `ACT-42` para comprobar que la mejora se sostiene.
  
 ---
  
