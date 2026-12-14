@@ -14,4 +14,4 @@ Seleccione **como mínimo tres (3) prácticas** que el equipo aplicará en el pr
  
 **Relación con el ciclo PDCA (Paso 4).** La práctica 1 es la que sostiene en el tiempo el cambio que estandarizó el ciclo de [[E2-04a-Ciclo-PDCA]]: el conjunto de datos adversos y las pruebas automatizadas del ciclo pasan a ser la batería de regresión que se ejecuta en cada *Pull Request*, de modo que la mejora no depende de repetir el ciclo.
  
-> **Recuerde:** el PDCA (Paso 4) es la mejora formal y se activa cuando un indicador se desvía. Estas prácticas son hábitos que mejoran el proceso en pasos pequeños y constantes, y hacen más efectivos los ciclos formales.
+> **Recuerde:** el PDCA (Paso 4) es la mejora formal y se activa cuando un indicador se desvía. Estas prácticas son hábitos que mejoran el proceso en pasos pequeños y constantes, y hacen más efectivos los ciclos formales. 
