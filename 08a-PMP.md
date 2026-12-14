@@ -23,7 +23,7 @@
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
 | 1.0 | 13/11/2026 | Versión inicial: cláusulas 1 a 9, materia preliminar y final, y brechas declaradas | Entrega 1 |
-| 2.0 | 13/12/2026 | Cláusulas 2 (referencias), 4.2 (plan de mejora del proceso), 6.3 (control del cronograma), 6.5 (aseguramiento de la calidad), 8.6, 8.7 (medición),, 8.8 (revisiones y auditorías), 8.9 (verificación y validación) y brechas declaradas | Entrega 2: se incorporan el plan de calidad de producto y de calidad en uso, los KPI de los tres procesos críticos, el primer ciclo de mejora (PDCA) y las prácticas de mejora continua. Es una actualización no programada (cláusula 1.2). El contrato no cambia |
+| 2.0 | 13/12/2026 | Cláusulas 2 (referencias), 4.2 (plan de mejora del proceso), 6.3 (control del cronograma), 6.5 (aseguramiento de la calidad), 8.6, 8.7 (medición), 8.8 (revisiones y auditorías), 8.9 (verificación y validación) y brechas declaradas | Entrega 2: se incorporan el plan de calidad de producto y de calidad en uso, los KPI de los tres procesos críticos, el primer ciclo de mejora (PDCA) y las prácticas de mejora continua. Es una actualización no programada (cláusula 1.2). El contrato no cambia |
  
 **Prefacio.** Este plan describe cómo el equipo gestionará el desarrollo de FinAnalyze durante seis meses, en un escenario académico en el que el equipo actúa como una consultora que responde a una licitación. Sigue la estructura de la ISO/IEC/IEEE 16326:2009 y se apoya en los procesos de ISO/IEC/IEEE 12207:2017 y en CMMI. Está dirigido al docente o monitor que evalúa la propuesta y a los integrantes del equipo, que deben poder defender cualquier sección.
  
