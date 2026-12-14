@@ -11,7 +11,7 @@ Seleccione **como mínimo tres (3)** de las ocho características, teniendo en c
 | Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
 |---|---|---|---|
 | Adecuación funcional |Si|FinAnalyze debe proporcionar resultados financieros correctos y proyecciones confiables. La exactitud de los indicadores y resultados constituye una necesidad central del producto (#47, #59). |[CAR-01]|
-| Eficiencia de desempeño |Si|El sistema debe responder oportunamente, soportar usuarios concurrentes y procesar las alertas de flujo de caja dentro de los tiempos establecidos (#9, #10, #15, #18, #46, #66)|[CAR-02]|
+| Eficiencia de desempeño |Si|El sistema debe responder oportunamente, soportar usuarios concurrentes y procesar las alertas de flujo de caja dentro de los tiempos establecidos (#9, #10, #15, #46, #66). El tiempo que la empresa dedica al análisis (#18) se mide como eficiencia en uso en E2-02a|[CAR-02]|
 | Compatibilidad |Si|FinAnalyze debe interoperar con sistemas ERP y contables para intercambiar información financiera sin transformaciones manuales innecesarias (#36), y funcionar en los navegadores y tamaños de pantalla de uso habitual para facilitar su utilización en distintos entornos de acceso (#19)|[CAR-03]|
 | Usabilidad |Si|Los usuarios necesitan comprender e interpretar los indicadores financieros, navegar por los módulos y utilizar las funcionalidades de manera sencilla y accesible (#12, #13, #14)|[CAR-04]|
 | Fiabilidad |Si|El sistema debe mantener su disponibilidad, recuperarse ante fallos y garantizar la continuidad y entrega correcta de las alertas financieras (#11, #17, #37, #67)|[CAR-05]|
