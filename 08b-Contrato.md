@@ -1,5 +1,12 @@
 # Paso 8.3 — Contrato
- 
+
+---
+> Revisión cruzada · Revisor: Tomás Ospina · Fecha: 14/12/2026
+> Alcance: Contrato, 08b Contrato.
+> Verificado: Revisión cruzada: 08b Contrato — revisor Tomas Ospina ; sin hallazgos.
+> Hallazgos: Ninguno.
+> Resultado: Aprovado.
+
 # Contrato de desarrollo de software — FinAnalyze
  
 > Modelo didáctico de un contrato de desarrollo de software, elaborado con la estructura vista en clase (identificación, qué se entrega, tiempo y dinero, propiedad, calidad y conflictos). Es un ejercicio de simulación con propósitos académicos: un contrato real debe revisarse con un abogado, porque las reglas cambian según el país (en Colombia la intervención de un abogado no es obligatoria, pero las empresas como la que simulamos suelen contar con uno que revisa sus contratos). Se apoya en los procesos de adquisición (cliente) y suministro (proveedor) de ISO/IEC/IEEE 12207:2017 (cláusulas 6.1.1 y 6.1.2) y en el PMP del proyecto (08a), que es su Anexo 4.
