@@ -62,9 +62,9 @@ Se agrupan las causas de **Proceso**, **Herramientas** y **Datos/Entorno** porqu
  
 | Acción | Responsable | Plazo |
 | :--- | :--- | :--- |
-| **1. Construir un *dataset* maestro de pruebas adversas (`fixtures_erp_dirty.json`):** Incluir registros contables con campos nulos, monedas/fechas mal formateadas y lotes de 10.000 transacciones simultáneas para ejercitar `RSG-01 (#71)` y `RSG-04 (#74)`. | Juan Mateo Mayorga *(Gestor de Riesgos)* | 3 días hábiles (previo al inicio de `ACT-23`) |
-| **2. Automatizar pruebas de validación de esquema y latencia en GitHub Actions:** Configurar un *job* en el pipeline de CI que ejecute pruebas de validación estricta (Pydantic) y medición de tiempo de respuesta (< 2,0 s) contra el *dataset* adverso en cada *Pull Request*. | Andrés Felipe Muñoz *(Ingeniero de Procesos)* | 4 días hábiles |
-| **3. Actualizar la *checklist* de salida del proceso `07c`:** Exigir como requisito obligatorio para cerrar cualquier actividad de integración (`ACT-23`, `31`, `39`, `42`) la evidencia de ejecución exitosa del *dataset* adverso y de carga, auditada por un par distinto al autor. | Alejandro Pérez *(Líder del proceso `07c`)* | 2 días hábiles |
+| **1. Construir un *dataset* maestro de pruebas adversas (`fixtures_erp_dirty.json`):** Incluir registros contables con campos nulos, monedas/fechas mal formateadas y lotes de 10.000 transacciones simultáneas para ejercitar `RSG-01 (#71)` y `RSG-04 (#74)`. | Juan Mateo Mayorga *(responsable de gestión de riesgos y dueño de RSG-01)* y Andrés Felipe Muñoz *(dueño de RSG-04)* | 3 días hábiles (previo al inicio de `ACT-23`) |
+| **2. Automatizar pruebas de validación de esquema y latencia en GitHub Actions:** Configurar un *job* en el pipeline de CI que ejecute pruebas de validación estricta (Pydantic) y medición de tiempo de respuesta (< 2,0 s) contra el *dataset* adverso en cada *Pull Request*. | Alejandro Pérez *(responsable de integración y pruebas)* | 4 días hábiles |
+| **3. Actualizar la *checklist* de salida del proceso `07c`:** Exigir como requisito obligatorio para cerrar cualquier actividad de integración (`ACT-23`, `31`, `39`, `42`) la evidencia de ejecución exitosa del *dataset* adverso y de carga, auditada por un par distinto al autor. | Alejandro Pérez *(responsable de integración y pruebas, líder del proceso 07c)* | 2 días hábiles |
  
 * **Valor del KPI que se espera alcanzar:** **`DDE ≥ 92 %`** (Meta del proyecto: `≥ 90 %`).
  
