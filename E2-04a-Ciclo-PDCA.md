@@ -66,7 +66,7 @@ Se agrupan las causas de **Proceso**, **Herramientas** y **Datos/Entorno** porqu
 | **2. Automatizar pruebas de validación de esquema y latencia en GitHub Actions:** Configurar un *job* en el pipeline de CI que ejecute pruebas de validación estricta (Pydantic) y medición de tiempo de respuesta (< 2,0 s) contra el *dataset* adverso en cada *Pull Request*. | Alejandro Pérez *(responsable de integración y pruebas)* | 4 días hábiles |
 | **3. Actualizar la *checklist* de salida del proceso `07c`:** Exigir como requisito obligatorio para cerrar cualquier actividad de integración (`ACT-23`, `31`, `39`, `42`) la evidencia de ejecución exitosa del *dataset* adverso y de carga, auditada por un par distinto al autor. | Alejandro Pérez *(responsable de integración y pruebas, líder del proceso 07c)* | 2 días hábiles |
  
-* **Valor del KPI que se espera alcanzar:** **`DDE ≥ 92 %`** (Meta del proyecto: `≥ 90 %`).
+* **Valor del KPI que se espera alcanzar:** `DDE ≥ 90 %` (meta del proyecto), con la expectativa de superar el `92 %`.
  
 ---
  
