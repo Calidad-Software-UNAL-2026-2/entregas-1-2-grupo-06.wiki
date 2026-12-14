@@ -111,5 +111,5 @@ Dado que la mejora fue suficiente y superó la meta establecida (`91,7 % ≥ 90 
  
 **Si no lo es**, registre la lección aprendida y describa el siguiente ciclo propuesto (no es necesario simularlo):
  
-* **Lección aprendida:** *No aplica — el ciclo piloto alcanzó el 91,7 % de DDE, superando la meta del 90 % establecida en el Paso 3.*
+* **Lección aprendida:** *La expectativa de 92 % se fijó por encima de la meta sin una justificación propia y no se alcanzó. En los próximos ciclos, la hipótesis se formula contra la meta del proyecto y cualquier expectativa adicional se justifica con datos*
 * **Siguiente ciclo propuesto:** *No aplica (mejora estandarizada en el flujo del proyecto).*
