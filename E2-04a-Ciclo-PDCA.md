@@ -54,7 +54,7 @@
  
 Se agrupan las causas de **Proceso**, **Herramientas** y **Datos/Entorno** porque actúan de forma acoplada: aunque los desarrolladores quieran probar bien, la falta de una compuerta de calidad formal en `07c` junto con la inexistencia de un *dataset* de anomalías y pruebas automatizadas de carga impide detectar defectos de integración antes del hito. 
  
-**Hipótesis:** *Si incorporamos un dataset estandarizado de pruebas adversas (JSON con campos nulos, tipos mixtos y picos de volumen basados en `RSG-01` y `RSG-04`) ejecutado automáticamente mediante un workflow de GitHub Actions y verificado con una checklist de salida obligatoria antes de cerrar las actividades de integración, entonces la eficacia de detección de defectos interna (`DDE`) aumentará del 70 % a al menos un **92 %**, superando tanto el umbral de alerta (85 %) como la meta del proyecto (90 %).*
+**Hipótesis:** *Si incorporamos un dataset estandarizado de pruebas adversas (JSON con campos nulos, tipos mixtos y picos de volumen basados en RSG-01 y RSG-04) ejecutado automáticamente mediante un workflow de GitHub Actions y verificado con una checklist de salida obligatoria antes de cerrar las actividades de integración, entonces la eficacia de detección de defectos interna (DDE) aumentará del 70 % a al menos un 90 % (meta del proyecto), superando el umbral de alerta (85 %). Se espera, además, superar el 92 %.*
  
 ---
  
