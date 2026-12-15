@@ -1,5 +1,15 @@
 # Paso 6.1 — Introducción a Estimación, Cronograma y Presupuesto
 
+>Revisión cruzada · Revisor: Andrés Muñoz · Fecha: 14/12/2026
+
+Alcance: KPI del proceso 06a.
+
+Verificado: Revisión cruzada: E2-06a Introducción a Estimación, Cronograma y Presupuesto — revisor Andrés Muñoz; sin hallazgos.
+
+Hallazgos: Ninguno.
+
+Resultado: Aprobado.
+
 Redactar una breve introducción de cómo el equipo abordará la
 estimación de esfuerzos, el cronograma y el presupuesto, mediante un
 ejercicio de *tailoring* de los procesos correspondientes de la norma
