@@ -1,7 +1,12 @@
-# Entrega 2 · Paso 3b — KPI del proceso Integración y pruebas del sistema
+# Entrega 2 · Paso 03b — KPI del proceso Integración y pruebas del sistema
  
 ---
- 
+> Revisión cruzada · Revisor: Tomás Ospina · Fecha: 14/12/2026
+> Alcance: KPI del proceso 07c.
+> Verificado: Revisión cruzada: E2-03b KPI Proceso Integración y pruebas del sistema — revisor Tomas Ospina ; sin hallazgos.
+> Hallazgos: Ninguno.
+> Resultado: Aprovado. 
+
 ## 1. Identificación del proceso
  
 - **Proceso:** Integración y pruebas del sistema. Responsable (líder del proceso): Alejandro Pérez.
