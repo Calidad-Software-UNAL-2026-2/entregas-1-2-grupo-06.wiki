@@ -1,5 +1,10 @@
 # Entrega 2 · Paso 3d — KPI del proceso Diseño de arquitectura y componentes
  
+>Revisión cruzada · Revisor: Andrés Muñoz · Fecha: 14/12/2026
+>Alcance: KPI del proceso Diseño de arquitectura y componentes, 03d.
+>Verificado: Revisión cruzada: E2-03d KPI Proceso Diseño de arquitectura y componentes — revisor Andrés Muñoz; sin hallazgos.
+>Hallazgos: Ninguno.
+>Resultado: Aprobado.
 ---
  
 ## 1. Identificación del proceso
