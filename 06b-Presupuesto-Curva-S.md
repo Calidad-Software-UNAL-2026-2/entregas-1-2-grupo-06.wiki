@@ -1,5 +1,11 @@
 # Paso 6.4 — Presupuesto y Curva S
 
+>Revisión cruzada · Revisor: Andrés Muñoz · Fecha: 14/12/2026
+>Alcance: Presupuesto y Curva S, proceso 06b.
+>Verificado: Revisión cruzada: E2-06b Presupuesto Curva S — revisor Andrés Muñoz; sin hallazgos.
+>Hallazgos: Ninguno.
+>Resultado: Aprobado.
+
 ## Costo base
 
 | Concepto | Valor | Observaciones |
